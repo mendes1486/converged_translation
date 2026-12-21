@@ -1,0 +1,4 @@
+# Keep bytes exactly: these files are recorded by checksum.
+source/** -text
+profiles/** -text
+translations/** -text
