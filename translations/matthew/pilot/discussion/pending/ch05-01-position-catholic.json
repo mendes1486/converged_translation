@@ -1,0 +1,187 @@
+{
+ "key": "3a683ac6c8fc185add030e2e1cdeb3ad9fb07eab725354e1ac9f900d7554e366",
+ "answer": {
+  "positions": [
+   {
+    "ref": "5:2",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument from round 2 stands. Jewish-context says an imperfect that follows a single-act aorist (ἀνοίξας) can be ingressive. The grammar allows that, but it does not mark it, and 13:54 has the same sequence (ἐλθὼν ... ἐδίδασκεν αὐτούς) with no onset meant. When Matthew means 'began' he writes ἤρξατο + infinitive (4:17, 11:7, 11:20, 16:21), even to open a speech (11:7 ἤρξατο ... λέγειν). 'Taught them, saying' does not make the teaching a finished act. It matches ἦν γὰρ διδάσκων at 7:29. The inceptive reading should be recorded in a note as the alternative.",
+    "evidence": "Mt 5:2 ἐδίδασκεν αὐτοὺς λέγων; 13:54; 4:17, 11:7, 11:20, 16:21 ἤρξατο + inf.; 7:28-29.",
+    "assumption": "6 (grammar first; do not settle what the Greek leaves unmarked; record the alternative); 1.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:3",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. The minority is right that μακάριος is not the εὐλογ- word, and a note should say so. But the line has the LXX macarism form for 'ashre (Ps 1:1; 31:1-2; 40:2), and the reason clauses ground the state in God's gifts. 'Fortunate' in current English suggests chance or circumstance, which the ὅτι clauses rule out. So it misleads more than 'blessed' does. Under my profile this is also the word the Church hears at the head of these nine lines. The first-century sense supports it, because the state is declared from God's side.",
+    "evidence": "Mt 5:3-11; LXX Ps 1:1, 31:1-2, 40:2; divine passives in 5:4, 6, 7, 9; Dodson μακάριος.",
+    "assumption": "5 (LXX form); 7 (continuity of worship vocabulary supported by the first-century sense); 9 (a refrain read aloud).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:3",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Everyone agrees αὐτῶν is fronted and emphatic. 'For theirs is the kingdom of heaven' keeps the Greek order and puts the possessor first, and predicate fronting of a possessive is current English, not archaic. End-focus in 'is theirs' gives the stress only when the sentence is read with that intonation, while fronting gives it in the word order itself, as the Greek does. 'For' renders causal ὅτι naturally and can be used in every reason clause of the series. The same wording must stand at 5:10.",
+    "evidence": "Mt 5:3, 5:10 ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν.",
+    "assumption": "9 (word order and the repeated frame read aloud); 1.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:4",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands, as at 5:3. παρακληθήσονται is a divine passive, and it echoes Isa 61:2 LXX (παρακαλέσαι πάντας τοὺς πενθοῦντας). The adjective must be the same in all nine lines.",
+    "evidence": "Mt 5:4; LXX Isa 61:2.",
+    "assumption": "5; 7; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:5",
+    "point": "p2",
+    "choice": "c3",
+    "argument": "My argument stands. 11:29 sets πραΰς beside ταπεινός, so 'humble' is excluded and the two qualities are distinct. 'Meek' keeps them distinct just as 'gentle' does. The objection that 'meek' sounds timid is answered by the text itself, because the same English word will be used of Christ at 11:29 and of the king at 21:5. In LXX Ps 36:7-11 the πραεῖς give up anger and wait on the Lord. That is a disposition toward God and not only a manner toward people, and 'meek' carries it better than 'gentle'. Dodson's 'mild' fits both words. Since 'gentle' gains nothing in meaning, the received word should not be dropped. A note can give 'gentle' as the alternative.",
+    "evidence": "Mt 5:5, 11:29, 21:5; LXX Ps 36:7-11; Dodson πραΰς 'mild, gentle'.",
+    "assumption": "7 (continuity not broken merely for novelty); 9 (one word at 5:5 / 11:29 / 21:5); 5.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:5",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. The collocation with κληρονομέω does reproduce LXX Ps 36:9, 11, 22, 29, and the note must name it. But in this speech γῆ is the whole earth (5:13 beside κόσμος in 5:14; 5:18; 5:35; 6:10), and the promise stands among eschatological gifts. 'Inherit the earth' keeps the psalm audible through 'inherit' and carries it to the scale Matthew gives it. That is a fuller sense rooted in the literal one, not a replacement for it.",
+    "evidence": "LXX Ps 36:9, 11, 22, 29; Mt 5:13-14, 5:18, 5:35, 6:10.",
+    "assumption": "1 (fuller sense rooted in the literal); 4; 2.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:6",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. 'Justice' cannot render 3:15 or 6:1, so it would break Matthew's single term into two English words. 'Righteousness' covers both conduct according to God's will and God's vindication (6:33; LXX Ps 16:15 joins δικαιοσύνη and χορτάζω), which keeps open the double sense the classicist wants.",
+    "evidence": "Mt 3:15, 5:6, 5:10, 5:20, 6:1, 6:33, 21:32; LXX Ps 16:15.",
+    "assumption": "7; 9; 2.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:8",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands, as at 5:3. The promise is the vision of God in the wording of LXX Ps 23:3-4, and the adjective must match the series.",
+    "evidence": "Mt 5:8; LXX Ps 23:3-4.",
+    "assumption": "5; 7; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:9",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My round-2 argument stands. Matthew uses τέκνα elsewhere (3:9, 7:11, 10:21, 23:37) and chooses υἱοί here and at 5:45, which ties the peacemakers to the υἱός of 3:17 and 4:3, 6. Jewish-context is right that the idiom expresses belonging and includes the whole people. A note will say plainly that women and men are meant. That keeps the inclusive referent without merging two Greek words into one English word.",
+    "evidence": "Mt 5:9, 5:45; 3:17; 4:3, 6; τέκνα 3:9, 7:11, 10:21, 23:37.",
+    "assumption": "9; 7; 6 (inclusive referent recorded in a note).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:10",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. This is the same noun as at 5:6, so it gets the same English. Righteous conduct (5:20, 6:1) is what provokes the persecution.",
+    "evidence": "Mt 5:6, 5:10, 5:20, 6:1.",
+    "assumption": "9; 7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:10",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. I grant that cause is primary here. The minority says the witness sense at 10:18 comes from εἰς μαρτύριον and not from ἕνεκεν. But I do not claim that ἕνεκεν means purpose. Dodson gives both 'for the sake of' and 'on account of', and English 'for the sake of' includes the cause while also allowing the relation of allegiance that Matthew's other uses show (10:18, 10:39, 16:25, 19:29). 'Because of' shuts that relation out. Where English can keep the range of the Greek, it should. It also gives one rendering with 5:11.",
+    "evidence": "Mt 5:10; 10:18, 10:39, 16:25, 19:29; Dodson ἕνεκεν.",
+    "assumption": "6 (keep the range where English can); 2; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. The key word must not change at the switch to the second person, and 'Blessed are you' joins the hearers to the blessing of 5:10.",
+    "evidence": "Mt 5:10-12.",
+    "assumption": "9; 7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p2",
+    "choice": "c2",
+    "argument": "My argument stands, as at 5:10 p3. ἐμοῦ takes the place of δικαιοσύνης, and 'for my sake' includes the cause ('on my account'). It also keeps the allegiance sense that Matthew's ἕνεκεν ἐμοῦ carries at 10:39 and 16:25. The teacher-disciple bond that jewish-context stresses fits within 'for my sake', and 'because of me' adds nothing that 'for my sake' excludes.",
+    "evidence": "Mt 5:10-11; 10:18, 10:39, 16:25.",
+    "assumption": "6; 2; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. The Greek leaves the subject as an unnamed 'they' in the verb endings. Keeping 'they' adds no word and matches the unnamed subject of ἐδίωξαν in 5:12, which links the hearers' persecutors with the prophets' persecutors.",
+    "evidence": "Mt 5:11 ὀνειδίσωσιν ... διώξωσιν ... εἴπωσιν; 5:12 οὕτως γὰρ ἐδίωξαν.",
+    "assumption": "1; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:12",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. I accept that the verb is not necessarily 'loud'. What I keep is that χαίρετε καὶ ἀγαλλιᾶσθε reproduces the scriptural summons to rejoice before God (LXX Ps 31:11; Rev 19:7), and that 'exult' keeps two distinct parallel verbs. The motive here is God's reward ἐν τοῖς οὐρανοῖς, which supplies the setting before God that the minority finds missing.",
+    "evidence": "Mt 5:12; LXX Ps 31:11; Rev 19:7; Dodson ἀγαλλιάω 'exult'.",
+    "assumption": "5; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:15",
+    "point": "p1",
+    "choice": "c1",
+    "argument": "My argument stands, and all seven agree. μόδιος is a specific household dry measure (Dodson: nearly two gallons). 'The grain measure' is understandable, and a note should give the size.",
+    "evidence": "Dodson μόδιος; Mt 5:15.",
+    "assumption": "9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:15",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands, and all seven agree. The generic article in ἐπὶ τὴν λυχνίαν pairs with τὸν μόδιον. 'The lampstand' keeps that pairing.",
+    "evidence": "Mt 5:15.",
+    "assumption": "1; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. δοξάζω belongs to δόξα, and 'praise' is needed for αἰνέω and ἐπαινέω. The 6:2 contrast (δοξασθῶσιν ὑπὸ τῶν ἀνθρώπων) reads well as 'glorify ... be glorified by people'.",
+    "evidence": "Mt 5:16; 6:2; 9:8; 15:31; Dodson δοξάζω.",
+    "assumption": "7; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "I am changing to 'good deeds'. My case for 'works' rested on the claim that one English word must render all six uses of ἔργον in Matthew and that 'deeds' could not render 11:2. The classicist and literary translators showed that 'deeds' does fit 11:2, 11:19 and 23:3, 5. So consistency no longer favors 'works'. In this verse the ἔργα are acts seen by others (ἴδωσιν, ἔμπροσθεν τῶν ἀνθρώπων). The nearest parallel is ἔργον καλόν for one visible act at 26:10, and 'deeds' says that directly. My assumption 7 allows continuity only where the first-century sense supports it and forbids writing later precision back into the Greek. Once the consistency argument fails, keeping 'works' would rest only on its later doctrinal use. 'Good works' should be recorded as the alternative.",
+    "evidence": "Mt 5:16; 11:2, 11:19, 23:3, 23:5, 26:10; Dodson ἔργον 'work, labor, action, deed'.",
+    "assumption": "7 (no later precision written back; continuity only where the first-century sense supports it); 6 (record the alternative); 9.",
+    "change_reason": "The classicist and literary translators answered my 11:2 argument: 'deeds' renders every ἔργον in Matthew naturally, so Matthew's usage no longer supports 'works'. Without that support, under assumption 7 'works' would rest only on later doctrinal use."
+   },
+   {
+    "ref": "5:16",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. τὸν ἐν τοῖς οὐρανοῖς and the plural ὑμῶν fix the single referent, God. English 'your' hides the plural, so lowercase can be heard as a human parent, which is an ambiguity English creates and the Greek does not have. The capital marks the identification as 'God' does for θεός, keeps the recurring formula recognizable up to the prayer of 6:9, and should be flagged in a note as interpretive.",
+    "evidence": "Mt 5:16, 5:45, 5:48, 6:1, 6:9, 7:11, 7:21; style.md on interpretive capitals.",
+    "assumption": "6; 9; 7.",
+    "change_reason": ""
+   }
+  ]
+ }
+}

@@ -4,9 +4,10 @@ import json
 import subprocess
 import sys
 from collections import Counter
+import threading
 from concurrent.futures import ThreadPoolExecutor
 
-from pipeline import config, runner, store, workspace
+from pipeline import compare, config, runner, store, workspace
 
 # Decisions about a whole verse (the choice is English text), not a point of meaning.
 VERSE_POINTS = ("wording", "confirm")
@@ -150,7 +151,7 @@ def put_json(folder, name, data):
 def put_drafts(folder, passage, pilot):
     from pipeline import freeze
     for agent, sheet in freeze.load_frozen(passage, pilot).items():
-        put_json(folder, f"drafts/{agent}.json", sheet)
+        put_json(folder, f"drafts/{agent}.json", compare.slim(sheet))
 
 
 def compose(passage, refs, pilot, ask, *, fixed=None, instructions="", label="compose"):
@@ -188,8 +189,11 @@ def compose(passage, refs, pilot, ask, *, fixed=None, instructions="", label="co
 
     task = section("finalize", "compose", passage=store.passage_spec(passage),
                    refs=", ".join(blank), instructions=instructions)
+    prefix = workspace.prefix(folder, [
+        *[f"drafts/{agent}.json" for agent in config.AGENTS],
+        f"aids/{passage['id']}.md", "worksheet.json", "decisions.json"])
     data = ask(folder, task, "record.json", label=f"{label} {passage['id']}",
-               log_path=log_path(pilot), validate=validate)
+               log_path=log_path(pilot), validate=validate, prefix=prefix)
     answers = {v["ref"]: v for v in data["verses"]}
     return {ref: dict(merge(verse, answers[ref]), points=points_used(by_ref[ref]))
             for ref, verse in blank.items()}
@@ -213,8 +217,19 @@ def votes_validator(key, wanted, flag, reason):
 
 def poll(turn):
     """Run `turn(agent)` for all seven in parallel. A failed turn raises; it is never a vote."""
-    with ThreadPoolExecutor(len(config.AGENTS)) as pool:
-        return dict(zip(config.AGENTS, pool.map(turn, config.AGENTS)))
+    stopped = threading.Event()
+
+    def guarded(agent):
+        if stopped.is_set():  # after a usage-limit stop no other turn starts
+            raise runner.UsageLimitReached("another turn hit the usage limit")
+        try:
+            return turn(agent)
+        except runner.UsageLimitReached:
+            stopped.set()
+            raise
+
+    with ThreadPoolExecutor(config.MAX_PARALLEL) as pool:
+        return dict(zip(config.AGENTS, pool.map(guarded, config.AGENTS)))
 
 
 def confirm(passage, verses, pilot, ask):
@@ -228,9 +243,12 @@ def confirm(passage, verses, pilot, ask):
         workspace.put_aids(folder, [passage])
         put_json(folder, "record.json", {"verses": list(verses.values())})
         put_json(folder, "decisions.json", [e for e in discussion if e["ref"] in refs])
+        prefix = workspace.prefix(folder, [
+            *[f"drafts/{a}.json" for a in config.AGENTS],
+            f"aids/{passage['id']}.md", "record.json", "decisions.json", "profile.md"])
         return ask(folder, section("finalize", "confirm", refs=", ".join(refs)), "votes.json",
                    label=f"confirm {passage['id']} {agent}", log_path=log_path(pilot),
-                   validate=votes_validator("ref", refs, "confirms", "problem"))
+                   validate=votes_validator("ref", refs, "confirms", "problem"), prefix=prefix)
 
     result = {ref: {} for ref in refs}
     for agent, data in poll(turn).items():

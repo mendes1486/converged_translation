@@ -20,16 +20,21 @@ PASSAGES = [{"id": "ch01-01", "first": "1:1", "last": "1:2"},
             {"id": "ch01-02", "first": "1:3", "last": "1:3"}]
 
 
+def fill_data(sheet):
+    """What a well-behaved translator writes: only the fields it fills."""
+    return {"verses": [
+        {"ref": verse["ref"], "glosses": ["g"] * len(verse["trace"]), "literal": "literal",
+         "rendering": "Rendering [of it].", "self_check": "checked",
+         "supplied": [{"text": "of it", "reason": "sense"}],
+         "variants": [{"unit": "u", "note": "n"}]} for verse in sheet["verses"]],
+        "term_list": "| x | y | | |"}
+
+
 def fill(path):
-    """What a well-behaved translator does to a worksheet."""
+    """Write the fill file for the worksheet at `path`."""
     sheet = json.loads(path.read_text(encoding="utf-8"))
-    for verse in sheet["verses"]:
-        for token in verse["trace"]:
-            token["gloss"] = "g"
-        verse.update(literal="literal", rendering="Rendering [of it].", self_check="checked",
-                     supplied=[{"text": "of it", "reason": "sense"}],
-                     variants=[{"unit": "u", "note": "n"}])
-    path.write_text(json.dumps(sheet, ensure_ascii=False), encoding="utf-8")
+    path.with_name(path.stem + ".fill.json").write_text(
+        json.dumps(fill_data(sheet), ensure_ascii=False), encoding="utf-8")
 
 
 class Base(unittest.TestCase):
@@ -53,7 +58,7 @@ class Base(unittest.TestCase):
         self.calls = []
         self.lock = threading.Lock()
 
-    def turn(self, behave, folder, task, *, label, log_path=None):
+    def turn(self, behave, folder, task, *, label, log_path=None, prefix=""):
         _, agent, pid = label.split()
         with self.lock:
             self.calls.append((agent, pid, task))
@@ -102,7 +107,7 @@ class DraftTest(Base):
         calls = self.calls_for("orthodox")
         self.assertEqual([p for p, _ in calls], ["ch01-01"] * 4)
         self.assertNotIn("rejected", calls[0][1])
-        self.assertIn("tokens without a gloss", calls[1][1])
+        self.assertIn("fill file was not written", calls[1][1])
         self.assertIn("orthodox stopped at ch01-01", out)
         self.assertEqual(len(self.calls_for("catholic")), 2)
 
@@ -116,12 +121,66 @@ class DraftTest(Base):
                        lambda s: s["verses"][0]["trace"][0].update(matthew_count=999),
                        lambda s: s["verses"][0]["trace"].pop(),
                        lambda s: s["verses"].append(dict(s["verses"][0]))):
-            path.write_text(original, encoding="utf-8")
-            fill(path)
-            sheet = json.loads(path.read_text(encoding="utf-8"))
+            sheet, found = draft.merge_fill(original, fill_data(json.loads(original)))
+            self.assertEqual(found, [])
             self.assertEqual(draft.problems(sheet, json.loads(original)), [])
             change(sheet)
             self.assertTrue(draft.problems(sheet, json.loads(original)))
+
+    def test_apparatus_spacing_is_not_an_alteration(self):
+        original = {"passage": "p", "profile": "a", "verses": [
+            {"ref": "5:11", "greek": "g", "apparatus": ["x\u00a0]\u00a0y"],
+             "absent_from_base_text": False, "trace": []}]}
+        sheet = json.loads(json.dumps(original))
+        sheet["verses"][0]["apparatus"] = ["x ] y"]
+        self.assertEqual(draft._altered(sheet, original), [])
+        sheet["verses"][0]["apparatus"] = ["x ] z"]
+        self.assertEqual(draft._altered(sheet, original), ["5:11: `apparatus` was altered"])
+
+    def test_fill_file_is_merged_and_term_list_appended_in_code(self):
+        self.assertEqual(self.run_draft()[0], 0)
+        sheet = store.read_json(draft.workspace_path("catholic", PASSAGES[0]))
+        original = json.loads(draft.pristine(PASSAGES[0], "catholic"))
+        self.assertEqual(sheet["verses"][0]["greek"], original["verses"][0]["greek"])
+        self.assertEqual(sheet["verses"][0]["rendering"], "Rendering [of it].")
+        self.assertTrue(all(t["gloss"] == "g" for t in sheet["verses"][0]["trace"]))
+        terms = (config.WORKSPACE_ROOT / "main" / "draft" / "catholic" / "term-list.md")
+        self.assertIn("## ch01-02", terms.read_text(encoding="utf-8"))
+
+    def test_fill_with_a_wrong_number_of_glosses_is_rejected(self):
+        original = draft.pristine(PASSAGES[0], "catholic")
+        data = fill_data(json.loads(original))
+        data["verses"][0]["glosses"].pop()
+        self.assertTrue(draft.merge_fill(original, data)[1])
+        del data["verses"][1]
+        self.assertTrue(any("missing" in p for p in draft.merge_fill(original, data)[1]))
+
+    def test_a_usage_limit_stops_every_agent_and_keeps_finished_drafts(self):
+        def behave(agent, pid, path):
+            if agent == "catholic":
+                raise runner.UsageLimitReached("You've hit your 5-hour limit")
+            fill(path)
+        with self.assertRaises(runner.UsageLimitReached):
+            self.run_draft(behave)
+        started = {a for a, _, _ in self.calls}
+        self.assertLess(len(started), len(config.AGENTS))  # queued agents never started
+        self.assertFalse(draft.fill_path("catholic", PASSAGES[0]).exists())
+        self.calls.clear()  # a rerun finishes the rest and repeats no passing draft
+        self.assertEqual(self.run_draft()[0], 0)
+        self.assertEqual(len([a for a, p, _ in self.calls if (a, p) == ("catholic", "ch01-01")]), 1)
+
+    def test_prefix_is_shared_first_and_private_last(self):
+        seen = {}
+
+        def run(folder, task, *, label, log_path=None, prefix=""):
+            seen[label.split()[1]] = prefix
+            fill(Path(folder) / "passages" / f"{label.split()[2]}.json")
+        self.assertEqual(draft.main(["ch01-01"], run=run), 0)
+        a, b = seen["catholic"], seen["orthodox"]
+        shared = next(i for i, (x, y) in enumerate(zip(a, b)) if x != y)
+        self.assertGreater(shared, a.index('<file path="aids/ch01-01.md">'))
+        self.assertGreater(shared, a.index("empty worksheet"))
+        self.assertLess(shared, a.index('<file path="profile.md">') + 40)
 
     def test_failed_turn_output_is_discarded(self):
         def behave(agent, pid, path):
@@ -134,6 +193,7 @@ class DraftTest(Base):
         sheet = draft.workspace_path("classicist", PASSAGES[0])
         self.assertEqual(sheet.read_text(encoding="utf-8"),
                          draft.pristine(PASSAGES[0], "classicist"))
+        self.assertFalse(draft.fill_path("classicist", PASSAGES[0]).exists())
 
     def test_refuses_missing_profile(self):
         (config.PROFILES / "literary.md").unlink()

@@ -1,0 +1,16 @@
+{
+ "model": "claude-opus-5-5",
+ "profiles": {
+  "historical-critical": "e7abcb9071d4803f703288931256b60d34f3eb47a8f0789c7ec01fe40d4eb11d",
+  "jewish-context": "b3a2ba1bbcbcffc65204ac15cd1c45205b3034ca39af8d5e021b869be61b8da0",
+  "catholic": "89886a2e639d546cd1a92ccbac0c71280c845e1b2bd47d9efbcafb3ef8f5b747",
+  "orthodox": "4b0ba5c35c6ddd490d2127c1d5b9766d984105b6ef0a3c2723468d72a4ababc8",
+  "evangelical": "a29d4a5269a61234144493bcc75cbbd8bacb8e8ac3d5b316459a7ec2d2be7b51",
+  "classicist": "84ee1e0a3e0bf6a475693f6a6d7ce2cb25fc105c66c3afc684c794514ea915b4",
+  "literary": "c6dd332fc42c9cb34b5d97a4dc603e101d3757bde4c7011ba5f8b450f785e54b"
+ },
+ "date": "2026-12-21",
+ "dates": [
+  "2026-12-21"
+ ]
+}

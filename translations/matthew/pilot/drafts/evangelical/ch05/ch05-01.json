@@ -1,0 +1,750 @@
+{
+ "passage": "5:1-16",
+ "profile": "evangelical",
+ "tag_mismatches": [],
+ "verses": [
+  {
+   "ref": "5:1",
+   "greek": "Ἰδὼν δὲ τοὺς ὄχλους ἀνέβη εἰς τὸ ὄρος· καὶ καθίσαντος αὐτοῦ προσῆλθαν αὐτῷ οἱ μαθηταὶ αὐτοῦ·",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "Ἰδὼν", "lemma": "ὁράω", "morph": "verb aorist active participle nominative singular masculine", "n": 1, "matthew_count": 73, "gloss": "having seen (temporal participle: when he saw)"},
+    {"surface": "δὲ", "lemma": "δέ", "morph": "conjunction", "n": 2, "matthew_count": 493, "gloss": "now, and (marks a new scene; no contrast, so not rendered as a separate word)"},
+    {"surface": "τοὺς", "lemma": "ὁ", "morph": "article accusative plural masculine", "n": 3, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "ὄχλους", "lemma": "ὄχλος", "morph": "noun accusative plural masculine", "n": 4, "matthew_count": 49, "gloss": "crowds"},
+    {"surface": "ἀνέβη", "lemma": "ἀναβαίνω", "morph": "verb 3rd aorist active indicative singular", "n": 5, "matthew_count": 9, "gloss": "he went up"},
+    {"surface": "εἰς", "lemma": "εἰς", "morph": "preposition", "n": 6, "matthew_count": 218, "gloss": "into, onto (rendered within 'went up the mountain')"},
+    {"surface": "τὸ", "lemma": "ὁ", "morph": "article accusative singular neuter", "n": 7, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "ὄρος", "lemma": "ὄρος", "morph": "noun accusative singular neuter", "n": 8, "matthew_count": 16, "gloss": "mountain"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 9, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "καθίσαντος", "lemma": "καθίζω", "morph": "verb aorist active participle genitive singular masculine", "n": 10, "matthew_count": 8, "gloss": "having sat down (genitive absolute, temporal: after he sat down)"},
+    {"surface": "αὐτοῦ", "lemma": "αὐτός", "morph": "personal pronoun genitive singular masculine", "n": 11, "matthew_count": 918, "gloss": "he (subject of the genitive absolute)"},
+    {"surface": "προσῆλθαν", "lemma": "προσέρχομαι", "morph": "verb 3rd aorist active indicative plural", "n": 12, "matthew_count": 51, "gloss": "came to, approached"},
+    {"surface": "αὐτῷ", "lemma": "αὐτός", "morph": "personal pronoun dative singular masculine", "n": 13, "matthew_count": 918, "gloss": "him"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 14, "matthew_count": 2782, "gloss": "the (not rendered; 'his' makes the noun definite)"},
+    {"surface": "μαθηταὶ", "lemma": "μαθητής", "morph": "noun nominative plural masculine", "n": 15, "matthew_count": 73, "gloss": "disciples, learners"},
+    {"surface": "αὐτοῦ", "lemma": "αὐτός", "morph": "personal pronoun genitive singular masculine", "n": 16, "matthew_count": 918, "gloss": "his"}
+   ],
+   "literal": "Now having seen the crowds he went up onto the mountain; and he having sat down, his disciples came to him;",
+   "rendering": "When he saw the crowds, he went up the mountain, and after he sat down, his disciples came to him.",
+   "supplied": [],
+   "ambiguities": [
+    {
+     "words": "εἰς τὸ ὄρος",
+     "options": ["the mountain (a particular mountain the narrative has in view)", "the hill country (generic use of the article)", "a mountain"],
+     "choice": "the mountain",
+     "reason": "The Greek has the article, and Matthew repeats the same phrase at 14:23 (ἀνέβη εἰς τὸ ὄρος, checked in source/sblgnt_Matt.txt); 'the mountain' keeps the article without naming or locating the place, which the text does not do."
+    },
+    {
+     "words": "τοὺς ὄχλους ... οἱ μαθηταὶ αὐτοῦ",
+     "options": ["the disciples alone are the audience", "the disciples are the inner audience with the crowds also listening"],
+     "choice": "Rendered as the Greek has it, without deciding.",
+     "reason": "5:1 names both groups; the audience question is settled by 7:28 (outside this passage), not by changing the wording here."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "The subject 'he' is Jesus, named earlier in chapter 4. The Greek does not name him here, so 'he' is carried by the verb ending and is not bracketed. Pronouns for Jesus are lowercase by project style.",
+    "δέ marks a new scene, not a contrast, so it is not rendered as 'but'.",
+    "The genitive absolute καθίσαντος αὐτοῦ is rendered as a time clause. Sitting was the teacher's posture; that is background, not added to the text."
+   ],
+   "aids": ["aids/ch05-01.md (Dodson entries and MorphGNT concordance for ὁράω, ὄχλος, ἀναβαίνω, ὄρος, καθίζω, προσέρχομαι, μαθητής)", "source/sblgnt_Matt.txt (5:1-16; 14:23 for the same phrase)"],
+   "self_check": "Every token is accounted for. The participle is temporal and the genitive absolute is temporal. The aorists are rendered as simple past, and the plural verb προσῆλθαν agrees with 'disciples'. No apparatus entry. 'Mountain' matches 5:14 (same lemma)."
+  },
+  {
+   "ref": "5:2",
+   "greek": "καὶ ἀνοίξας τὸ στόμα αὐτοῦ ἐδίδασκεν αὐτοὺς λέγων·",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 1, "matthew_count": 1174, "gloss": "and (shown by starting a new sentence in English)"},
+    {"surface": "ἀνοίξας", "lemma": "ἀνοίγω", "morph": "verb aorist active participle nominative singular masculine", "n": 2, "matthew_count": 11, "gloss": "having opened (attendant circumstance: he opened ... and)"},
+    {"surface": "τὸ", "lemma": "ὁ", "morph": "article accusative singular neuter", "n": 3, "matthew_count": 2782, "gloss": "the (rendered by 'his')"},
+    {"surface": "στόμα", "lemma": "στόμα", "morph": "noun accusative singular neuter", "n": 4, "matthew_count": 11, "gloss": "mouth"},
+    {"surface": "αὐτοῦ", "lemma": "αὐτός", "morph": "personal pronoun genitive singular masculine", "n": 5, "matthew_count": 918, "gloss": "his"},
+    {"surface": "ἐδίδασκεν", "lemma": "διδάσκω", "morph": "verb 3rd imperfect active indicative singular", "n": 6, "matthew_count": 14, "gloss": "he was teaching / began to teach (imperfect)"},
+    {"surface": "αὐτοὺς", "lemma": "αὐτός", "morph": "personal pronoun accusative plural masculine", "n": 7, "matthew_count": 918, "gloss": "them"},
+    {"surface": "λέγων", "lemma": "λέγω", "morph": "verb present active participle nominative singular masculine", "n": 8, "matthew_count": 505, "gloss": "saying (introduces the speech)"}
+   ],
+   "literal": "and having opened his mouth he was teaching them, saying:",
+   "rendering": "He opened his mouth and began to teach them, saying:",
+   "supplied": [],
+   "ambiguities": [
+    {
+     "words": "ἐδίδασκεν",
+     "options": ["began to teach (ingressive)", "was teaching (in progress)", "taught (plain background)"],
+     "choice": "began to teach",
+     "reason": "A long discourse follows at once, so the imperfect most naturally marks the start of the teaching. The form alone does not decide this."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "Idiom: 'opened his mouth' (ἀνοίξας τὸ στόμα αὐτοῦ) introduces solemn speech. The image is clear to a modern reader, so it is kept.",
+    "λέγων is a speech formula. It is rendered 'saying:' and the quotation opens at 5:3. The speech runs past this passage, so no closing quotation mark is placed in 5:1-16."
+   ],
+   "aids": ["aids/ch05-01.md (ἀνοίγω, στόμα, διδάσκω, λέγω)", "source/sblgnt_Matt.txt"],
+   "self_check": "Every token is accounted for. 'Them' is plural. The imperfect is taken as ingressive and recorded. The pronoun is lowercase. No apparatus entry."
+  },
+  {
+   "ref": "5:3",
+   "greek": "Μακάριοι οἱ πτωχοὶ τῷ πνεύματι, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "Μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed (predicate adjective; no verb in Greek)"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "πτωχοὶ", "lemma": "πτωχός", "morph": "adjective nominative plural masculine", "n": 3, "matthew_count": 5, "gloss": "poor (substantival: the poor)"},
+    {"surface": "τῷ", "lemma": "ὁ", "morph": "article dative singular neuter", "n": 4, "matthew_count": 2782, "gloss": "the (not rendered; English 'in spirit' needs no article)"},
+    {"surface": "πνεύματι", "lemma": "πνεῦμα", "morph": "noun dative singular neuter", "n": 5, "matthew_count": 19, "gloss": "in spirit (dative of respect: the human spirit)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 6, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτῶν", "lemma": "αὐτός", "morph": "personal pronoun genitive plural masculine", "n": 7, "matthew_count": 918, "gloss": "theirs (possessive genitive, fronted for emphasis)"},
+    {"surface": "ἐστιν", "lemma": "εἰμί", "morph": "verb 3rd present active indicative singular", "n": 8, "matthew_count": 289, "gloss": "is"},
+    {"surface": "ἡ", "lemma": "ὁ", "morph": "article nominative singular feminine", "n": 9, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "βασιλεία", "lemma": "βασιλεία", "morph": "noun nominative singular feminine", "n": 10, "matthew_count": 55, "gloss": "kingdom, reign"},
+    {"surface": "τῶν", "lemma": "ὁ", "morph": "article genitive plural masculine", "n": 11, "matthew_count": 2782, "gloss": "of the (not rendered as 'the' in 'of heaven')"},
+    {"surface": "οὐρανῶν", "lemma": "οὐρανός", "morph": "noun genitive plural masculine", "n": 12, "matthew_count": 82, "gloss": "heavens (plural; rendered 'heaven')"}
+   ],
+   "literal": "Blessed the poor in the spirit, because theirs is the kingdom of the heavens.",
+   "rendering": "\"Blessed [are] the poor in spirit, because the kingdom of heaven is theirs.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek beatitude has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "μακάριοι",
+     "options": ["blessed", "happy", "fortunate", "to be congratulated / how favored"],
+     "choice": "blessed",
+     "reason": "This pronounces people favored, and each ὅτι clause grounds the favor in what God gives (the kingdom, future passives). It does not describe a feeling, which 'happy' would suggest. The form follows the Old Testament pronouncement (Ps 1:1 LXX ΜΑΚΑΡΙΟΣ ἀνήρ, checked in reference/lxx/Psalmi.txt). Profile assumption 7 (precision in theological vocabulary) drove keeping the weightier word. Limitation: English 'blessed' is also used for the εὐλογέω family, which is different Greek."
+    },
+    {
+     "words": "οἱ πτωχοὶ τῷ πνεύματι",
+     "options": ["those who know they are spiritually destitute before God (humble dependence)", "the humble or lowly in disposition", "the economically poor who are devout"],
+     "choice": "Rendered 'the poor in spirit', which keeps the Greek's dative of respect open. The first sense is judged most probable.",
+     "reason": "τῷ πνεύματι qualifies the poverty as being in the inner person. Isaiah 61:1 LXX (good news to πτωχοῖς) and 61:2 (comforting τοὺς πενθοῦντας) lie behind 5:3-4, and there the poor are the afflicted who look to God. Luke 6:20 lacks τῷ πνεύματι; Matthew's wording is translated and not harmonized with Luke's."
+    },
+    {
+     "words": "ἡ βασιλεία τῶν οὐρανῶν",
+     "options": ["kingdom of heaven", "kingdom of the heavens", "reign of heaven", "kingdom of God"],
+     "choice": "kingdom of heaven",
+     "reason": "This is Matthew's regular phrase, so it is kept recognizable (profile 7). The plural οὐρανῶν is rendered by the natural English singular, and the plural is recorded here. 'Kingdom' keeps both the rule and the realm, as Dodson's entry allows. 'Of God' would erase Matthew's distinctive wording."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "The kingdom clause uses the present ἐστιν, while 5:4-9 use futures. 5:10 ends with the same present clause, forming a frame (inclusio), so 5:3 and 5:10 have identical English endings.",
+    "πνεῦμα here is the human spirit, so it is lowercase. Watch-list word.",
+    "The opening quotation mark starts Jesus' discourse. Because the speech continues beyond this passage, the quotation is not closed in 5:1-16.",
+    "The beatitudes are very familiar in English. This rendering was built from the trace. Where it matches common wording, that is because the Greek leads there (SKILL rule 5)."
+   ],
+   "aids": ["aids/ch05-01.md (μακάριος, πτωχός, πνεῦμα, βασιλεία, οὐρανός)", "reference/lxx/Psalmi.txt (Ps 1:1)", "reference/lxx/Isaias.txt (Isa 61:1-2)"],
+   "self_check": "Every token is accounted for. The implied 'are' is bracketed. The ὅτι clause is causal. The plural 'heavens' is recorded. The present tense is kept as distinct from the futures. No apparatus entry."
+  },
+  {
+   "ref": "5:4",
+   "greek": "μακάριοι οἱ πενθοῦντες, ὅτι αὐτοὶ παρακληθήσονται.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the (ones) (rendered 'those')"},
+    {"surface": "πενθοῦντες", "lemma": "πενθέω", "morph": "verb present active participle nominative plural masculine", "n": 3, "matthew_count": 2, "gloss": "mourning (substantival: those who mourn)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 4, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτοὶ", "lemma": "αὐτός", "morph": "personal pronoun nominative plural masculine", "n": 5, "matthew_count": 918, "gloss": "they (stated subject; emphatic: they and no others)"},
+    {"surface": "παρακληθήσονται", "lemma": "παρακαλέω", "morph": "verb 3rd future passive indicative plural", "n": 6, "matthew_count": 9, "gloss": "will be comforted"}
+   ],
+   "literal": "Blessed the ones mourning, because they will be comforted.",
+   "rendering": "Blessed [are] those who mourn, because they will be comforted.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "οἱ πενθοῦντες",
+     "options": ["those who grieve over sin and over the state of God's people", "those who grieve over any loss or suffering"],
+     "choice": "Rendered 'those who mourn', which leaves the scope open.",
+     "reason": "The Greek gives no object. Isaiah 61:2 LXX (παρακαλέσαι πάντας τοὺς πενθοῦντας) shows mourning that God answers with comfort. Narrowing it in English would add an interpretation."
+    },
+    {
+     "words": "παρακληθήσονται",
+     "options": ["comforted (by God, implied agent)", "encouraged", "consoled"],
+     "choice": "will be comforted",
+     "reason": "Dodson's sense (d) 'comfort, console' fits after mourning. The passive implies God as agent, but 'by God' is not added. A note records this instead."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "The future passives in 5:4, 5:6, 5:7, and 5:9 are probably divine passives, with God as the one acting. The English keeps the passive and adds no agent.",
+    "The stated αὐτοί (also in 5:5-9) gives emphasis. Plain 'they' is used, because 'it is they who' repeated six times would be heavy."
+   ],
+   "aids": ["aids/ch05-01.md (πενθέω, παρακαλέω)", "reference/lxx/Isaias.txt (Isa 61:2)"],
+   "self_check": "Every token is accounted for. The present participle is substantival. The future passive is kept. 'Are' is bracketed. No apparatus entry."
+  },
+  {
+   "ref": "5:5",
+   "greek": "μακάριοι οἱ πραεῖς, ὅτι αὐτοὶ κληρονομήσουσι τὴν γῆν.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "πραεῖς", "lemma": "πραΰς", "morph": "adjective nominative plural masculine", "n": 3, "matthew_count": 3, "gloss": "gentle, meek (substantival)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 4, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτοὶ", "lemma": "αὐτός", "morph": "personal pronoun nominative plural masculine", "n": 5, "matthew_count": 918, "gloss": "they (emphatic)"},
+    {"surface": "κληρονομήσουσι", "lemma": "κληρονομέω", "morph": "verb 3rd future active indicative plural", "n": 6, "matthew_count": 3, "gloss": "will inherit"},
+    {"surface": "τὴν", "lemma": "ὁ", "morph": "article accusative singular feminine", "n": 7, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "γῆν", "lemma": "γῆ", "morph": "noun accusative singular feminine", "n": 8, "matthew_count": 43, "gloss": "earth, land"}
+   ],
+   "literal": "Blessed the gentle, because they will inherit the earth.",
+   "rendering": "Blessed [are] the gentle, because they will inherit the earth.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "οἱ πραεῖς",
+     "options": ["the gentle", "the meek", "the humble"],
+     "choice": "the gentle",
+     "reason": "Dodson gives 'mild, gentle'. Matthew uses πραΰς of Jesus at 11:29 and of the coming king at 21:5 (references from the aids), so the English should not sound like weakness. 'Meek' is dated and often heard that way. 'Humble' belongs better to ταπεινός."
+    },
+    {
+     "words": "τὴν γῆν",
+     "options": ["the earth", "the land (of promise)"],
+     "choice": "the earth",
+     "reason": "The wording draws on Psalm 36 LXX (37 Hebrew), where the righteous and those who wait for the Lord 'will inherit the land' (36:9, 22, 29 LXX, checked). There γῆ is the promised land. Profile assumptions 1 and 5 allow the promise to reach further than its first setting without going against the words. Matthew's horizon in the same discourse is γῆ in its widest sense (5:13 'salt of the earth', 5:18 'heaven and earth'), so 'earth' is kept, the same as 5:13. 'Land' is a real alternative."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "Old Testament background: in the LXX Psalms file opened here, Ps 36:11 reads οἱ δέ πρᾳεῖς κληρονομήσουσιν, without γῆν in that line, while 36:9 has κληρονομήσουσιν τὴν γῆν and 36:22, 36:29 have κληρονομήσουσι γῆν. The Hebrew of Ps 37:11 was not checked; my recollection that it includes 'land' is unverified. Matthew's wording is translated as it stands.",
+    "Key term: γῆ is rendered 'earth' in 5:5 and 5:13."
+   ],
+   "aids": ["aids/ch05-01.md (πραΰς, κληρονομέω, γῆ)", "reference/lxx/Psalmi.txt (Ps 36:9, 36:11, 36:22, 36:29)"],
+   "self_check": "Every token is accounted for. The future active is kept. 'Are' is bracketed. The Old Testament link is noted, with the unverified Hebrew marked. No apparatus entry."
+  },
+  {
+   "ref": "5:6",
+   "greek": "μακάριοι οἱ πεινῶντες καὶ διψῶντες τὴν δικαιοσύνην, ὅτι αὐτοὶ χορτασθήσονται.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the (ones) (one article governs both participles; rendered 'those')"},
+    {"surface": "πεινῶντες", "lemma": "πεινάω", "morph": "verb present active participle nominative plural masculine", "n": 3, "matthew_count": 9, "gloss": "hungering (substantival)"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 4, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "διψῶντες", "lemma": "διψάω", "morph": "verb present active participle nominative plural masculine", "n": 5, "matthew_count": 5, "gloss": "thirsting"},
+    {"surface": "τὴν", "lemma": "ὁ", "morph": "article accusative singular feminine", "n": 6, "matthew_count": 2782, "gloss": "the (not rendered; abstract noun)"},
+    {"surface": "δικαιοσύνην", "lemma": "δικαιοσύνη", "morph": "noun accusative singular feminine", "n": 7, "matthew_count": 7, "gloss": "righteousness (object of hunger and thirst: for righteousness)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 8, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτοὶ", "lemma": "αὐτός", "morph": "personal pronoun nominative plural masculine", "n": 9, "matthew_count": 918, "gloss": "they (emphatic)"},
+    {"surface": "χορτασθήσονται", "lemma": "χορτάζω", "morph": "verb 3rd future passive indicative plural", "n": 10, "matthew_count": 4, "gloss": "will be filled, satisfied (as with food)"}
+   ],
+   "literal": "Blessed the ones hungering and thirsting the righteousness, because they will be filled.",
+   "rendering": "Blessed [are] those who hunger and thirst for righteousness, because they will be filled.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "τὴν δικαιοσύνην",
+     "options": ["righteousness as conduct that conforms to God's will", "justice, God setting things right for the oppressed", "a righteous standing given by God (the forensic sense familiar from Paul)"],
+     "choice": "righteousness",
+     "reason": "In Matthew the word mostly concerns doing God's will (3:15, 5:20, 6:1, 6:33 in the aids' list; 5:10 here). By profile assumption 2 and the lexical method, Paul's sense is not read into Matthew. The English 'righteousness' keeps the term recognizable (profile 7) and covers both conduct and God's setting things right, without narrowing to 'justice'. Watch-list word."
+    },
+    {
+     "words": "χορτασθήσονται",
+     "options": ["will be filled", "will be satisfied"],
+     "choice": "will be filled",
+     "reason": "This keeps the food image begun by 'hunger and thirst'. Matthew uses the same verb for crowds eating their fill (14:20, 15:37 in the aids' list)."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "πεινάω and διψάω take a direct accusative object here. That the usual construction is the genitive is background knowledge and unverified. English 'for' renders the object relation.",
+    "Key term: δικαιοσύνη is rendered 'righteousness', the same as 5:10."
+   ],
+   "aids": ["aids/ch05-01.md (πεινάω, διψάω, δικαιοσύνη, χορτάζω)"],
+   "self_check": "Every token is accounted for. One article governs both participles, rendered 'those who hunger and thirst'. The future passive is kept. 'Are' is bracketed. The unverified grammar claim is marked. No apparatus entry."
+  },
+  {
+   "ref": "5:7",
+   "greek": "μακάριοι οἱ ἐλεήμονες, ὅτι αὐτοὶ ἐλεηθήσονται.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "ἐλεήμονες", "lemma": "ἐλεήμων", "morph": "adjective nominative plural masculine", "n": 3, "matthew_count": 1, "gloss": "merciful (substantival)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 4, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτοὶ", "lemma": "αὐτός", "morph": "personal pronoun nominative plural masculine", "n": 5, "matthew_count": 918, "gloss": "they (emphatic)"},
+    {"surface": "ἐλεηθήσονται", "lemma": "ἐλεάω", "morph": "verb 3rd future passive indicative plural", "n": 6, "matthew_count": 8, "gloss": "will be shown mercy"}
+   ],
+   "literal": "Blessed the merciful, because they will be shown mercy.",
+   "rendering": "Blessed [are] the merciful, because they will be shown mercy.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [],
+   "variants": [],
+   "notes": [
+    "Wordplay: ἐλεήμονες and ἐλεηθήσονται share a root. 'Merciful ... mercy' keeps the echo.",
+    "Tag doubt: the lemma is given as ἐλεάω, and Dodson has no entry under that form. The usual dictionary form is ἐλεέω (background knowledge, unverified). The tag is kept, and the sense 'show mercy' is not affected.",
+    "The future passive is probably a divine passive (God shows mercy). No agent is added."
+   ],
+   "aids": ["aids/ch05-01.md (ἐλεήμων; ἐλεάω concordance, no Dodson entry)"],
+   "self_check": "Every token is accounted for. 'Are' is bracketed. The tag doubt is recorded, and the tag is unchanged. No apparatus entry."
+  },
+  {
+   "ref": "5:8",
+   "greek": "μακάριοι οἱ καθαροὶ τῇ καρδίᾳ, ὅτι αὐτοὶ τὸν θεὸν ὄψονται.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "καθαροὶ", "lemma": "καθαρός", "morph": "adjective nominative plural masculine", "n": 3, "matthew_count": 3, "gloss": "pure, clean (substantival)"},
+    {"surface": "τῇ", "lemma": "ὁ", "morph": "article dative singular feminine", "n": 4, "matthew_count": 2782, "gloss": "the (not rendered)"},
+    {"surface": "καρδίᾳ", "lemma": "καρδία", "morph": "noun dative singular feminine", "n": 5, "matthew_count": 16, "gloss": "in heart (dative of respect)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 6, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτοὶ", "lemma": "αὐτός", "morph": "personal pronoun nominative plural masculine", "n": 7, "matthew_count": 918, "gloss": "they (emphatic)"},
+    {"surface": "τὸν", "lemma": "ὁ", "morph": "article accusative singular masculine", "n": 8, "matthew_count": 2782, "gloss": "the (not rendered with 'God')"},
+    {"surface": "θεὸν", "lemma": "θεός", "morph": "noun accusative singular masculine", "n": 9, "matthew_count": 51, "gloss": "God (fronted before the verb)"},
+    {"surface": "ὄψονται", "lemma": "ὁράω", "morph": "verb 3rd future middle indicative plural", "n": 10, "matthew_count": 73, "gloss": "will see"}
+   ],
+   "literal": "Blessed the pure in the heart, because they God will see.",
+   "rendering": "Blessed [are] the pure in heart, because they will see God.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "οἱ καθαροὶ τῇ καρδίᾳ",
+     "options": ["morally pure and undivided in the inner person", "ritually clean"],
+     "choice": "pure in heart (inner moral purity)",
+     "reason": "The dative 'in heart' moves the purity inward, away from ritual cleanness. Matthew later sets the heart against outward cleanness (15:18-19, 23:26 in the aids' references; not reread here). 'Pure in heart' keeps the Greek's form."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "τὸν θεόν stands before the verb for prominence. English end position ('will see God') gives similar weight."
+   ],
+   "aids": ["aids/ch05-01.md (καθαρός, καρδία, θεός, ὁράω)"],
+   "self_check": "Every token is accounted for. The future middle form of ὁράω is active in meaning. 'Heart' is singular, as in the Greek. 'Are' is bracketed. No apparatus entry."
+  },
+  {
+   "ref": "5:9",
+   "greek": "μακάριοι οἱ εἰρηνοποιοί, ὅτι αὐτοὶ υἱοὶ θεοῦ κληθήσονται.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "εἰρηνοποιοί", "lemma": "εἰρηνοποιός", "morph": "adjective nominative plural masculine", "n": 3, "matthew_count": 1, "gloss": "peacemakers (substantival)"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 4, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτοὶ", "lemma": "αὐτός", "morph": "personal pronoun nominative plural masculine", "n": 5, "matthew_count": 918, "gloss": "they (emphatic)"},
+    {"surface": "υἱοὶ", "lemma": "υἱός", "morph": "noun nominative plural masculine", "n": 6, "matthew_count": 89, "gloss": "sons (predicate nominative with the passive 'be called')"},
+    {"surface": "θεοῦ", "lemma": "θεός", "morph": "noun genitive singular masculine", "n": 7, "matthew_count": 51, "gloss": "of God"},
+    {"surface": "κληθήσονται", "lemma": "καλέω", "morph": "verb 3rd future passive indicative plural", "n": 8, "matthew_count": 26, "gloss": "will be called"}
+   ],
+   "literal": "Blessed the peacemakers, because they sons of God will be called.",
+   "rendering": "Blessed [are] the peacemakers, because they will be called sons of God.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "υἱοὶ θεοῦ",
+     "options": ["sons of God", "children of God", "sons and daughters of God"],
+     "choice": "sons of God",
+     "reason": "The referent is every peacemaker, women included. The Greek uses υἱός, not τέκνον, and in Matthew 'son' carries the standing of an heir and the family likeness to the Father (compare 5:45, outside this passage). Profile assumption 7 asks that distinctions in the Greek survive. 'Children' would merge υἱός with τέκνον. The English is grammatically masculine but does not exclude women, as stated in the note."
+    },
+    {
+     "words": "κληθήσονται",
+     "options": ["will be named / acknowledged as (and so will be)", "will merely be labeled"],
+     "choice": "will be called",
+     "reason": "In biblical idiom, being called something by God means being recognized as it. The English 'called' keeps the passive. God is the implied namer and is not added."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "Gender: υἱοί is grammatically masculine. The referent is all peacemakers, men and women. 'Sons' is kept for the reason given in the ambiguities; 'children of God' is the alternative.",
+    "εἰρηνοποιός occurs only here in the New Testament (per the aids)."
+   ],
+   "aids": ["aids/ch05-01.md (εἰρηνοποιός, υἱός, καλέω)"],
+   "self_check": "Every token is accounted for. The future passive is kept. The gendered term is recorded under the method in lexical-method.md. 'Are' is bracketed. No apparatus entry."
+  },
+  {
+   "ref": "5:10",
+   "greek": "μακάριοι οἱ δεδιωγμένοι ἕνεκεν δικαιοσύνης, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "μακάριοι", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "οἱ", "lemma": "ὁ", "morph": "article nominative plural masculine", "n": 2, "matthew_count": 2782, "gloss": "the (ones) (rendered 'those')"},
+    {"surface": "δεδιωγμένοι", "lemma": "διώκω", "morph": "verb perfect passive participle nominative plural masculine", "n": 3, "matthew_count": 6, "gloss": "having been persecuted (perfect: persecution that has happened and marks them)"},
+    {"surface": "ἕνεκεν", "lemma": "ἕνεκεν", "morph": "preposition", "n": 4, "matthew_count": 6, "gloss": "for the sake of, on account of"},
+    {"surface": "δικαιοσύνης", "lemma": "δικαιοσύνη", "morph": "noun genitive singular feminine", "n": 5, "matthew_count": 7, "gloss": "righteousness"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 6, "matthew_count": 141, "gloss": "because"},
+    {"surface": "αὐτῶν", "lemma": "αὐτός", "morph": "personal pronoun genitive plural masculine", "n": 7, "matthew_count": 918, "gloss": "theirs"},
+    {"surface": "ἐστιν", "lemma": "εἰμί", "morph": "verb 3rd present active indicative singular", "n": 8, "matthew_count": 289, "gloss": "is"},
+    {"surface": "ἡ", "lemma": "ὁ", "morph": "article nominative singular feminine", "n": 9, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "βασιλεία", "lemma": "βασιλεία", "morph": "noun nominative singular feminine", "n": 10, "matthew_count": 55, "gloss": "kingdom"},
+    {"surface": "τῶν", "lemma": "ὁ", "morph": "article genitive plural masculine", "n": 11, "matthew_count": 2782, "gloss": "of the (not rendered as 'the')"},
+    {"surface": "οὐρανῶν", "lemma": "οὐρανός", "morph": "noun genitive plural masculine", "n": 12, "matthew_count": 82, "gloss": "heavens (rendered 'heaven')"}
+   ],
+   "literal": "Blessed the ones having been persecuted for the sake of righteousness, because theirs is the kingdom of the heavens.",
+   "rendering": "Blessed [are] those who have been persecuted for the sake of righteousness, because the kingdom of heaven is theirs.",
+   "supplied": [
+    {"text": "are", "reason": "The Greek has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "οἱ δεδιωγμένοι",
+     "options": ["those who have been persecuted", "those who are persecuted"],
+     "choice": "those who have been persecuted",
+     "reason": "The perfect participle shows persecution already suffered and still marking the person. 'Have been' keeps the Greek form visible. The meaning of the perfect is debated (grammar-checks), so no stronger claim is made."
+    },
+    {
+     "words": "ἕνεκεν δικαιοσύνης",
+     "options": ["because they practice righteousness (doing God's will)", "for the cause of justice"],
+     "choice": "for the sake of righteousness",
+     "reason": "Consistent with 5:6. 5:11 restates the ground as 'for my sake', which ties righteousness to loyalty to Jesus."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "Frame (inclusio): the ὅτι clause repeats 5:3 word for word, and the English repeats it exactly.",
+    "ἕνεκεν is rendered 'for the sake of' here and 'for my sake' in 5:11."
+   ],
+   "aids": ["aids/ch05-01.md (διώκω, ἕνεκεν, δικαιοσύνη, βασιλεία, οὐρανός)"],
+   "self_check": "Every token is accounted for. The perfect passive is kept. The English ending is identical to 5:3. 'Are' is bracketed. No apparatus entry."
+  },
+  {
+   "ref": "5:11",
+   "greek": "μακάριοί ἐστε ὅταν ὀνειδίσωσιν ὑμᾶς καὶ διώξωσιν καὶ εἴπωσιν πᾶν ⸀πονηρὸν καθʼ ὑμῶν ψευδόμενοι ἕνεκεν ἐμοῦ.",
+   "absent_from_base_text": false,
+   "apparatus": [
+    "5:11 πονηρὸν WH Treg NA28 ] + ῥῆμα RP"
+   ],
+   "trace": [
+    {"surface": "μακάριοί", "lemma": "μακάριος", "morph": "adjective nominative plural masculine", "n": 1, "matthew_count": 13, "gloss": "blessed"},
+    {"surface": "ἐστε", "lemma": "εἰμί", "morph": "verb 2nd present active indicative plural", "n": 2, "matthew_count": 289, "gloss": "you (plural) are"},
+    {"surface": "ὅταν", "lemma": "ὅταν", "morph": "conjunction", "n": 3, "matthew_count": 19, "gloss": "when, whenever"},
+    {"surface": "ὀνειδίσωσιν", "lemma": "ὀνειδίζω", "morph": "verb 3rd aorist active subjunctive plural", "n": 4, "matthew_count": 3, "gloss": "they insult, reproach"},
+    {"surface": "ὑμᾶς", "lemma": "σύ", "morph": "personal pronoun accusative plural", "n": 5, "matthew_count": 456, "gloss": "you (plural)"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 6, "matthew_count": 1174, "gloss": "and (rendered by a comma in the English series)"},
+    {"surface": "διώξωσιν", "lemma": "διώκω", "morph": "verb 3rd aorist active subjunctive plural", "n": 7, "matthew_count": 6, "gloss": "they persecute (object 'you' carried over from ὑμᾶς)"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 8, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "εἴπωσιν", "lemma": "λέγω", "morph": "verb 3rd aorist active subjunctive plural", "n": 9, "matthew_count": 505, "gloss": "they say"},
+    {"surface": "πᾶν", "lemma": "πᾶς", "morph": "adjective accusative singular neuter", "n": 10, "matthew_count": 129, "gloss": "every, every kind of"},
+    {"surface": "πονηρὸν", "lemma": "πονηρός", "morph": "adjective accusative singular neuter", "n": 11, "matthew_count": 26, "gloss": "evil (thing) (substantival neuter)"},
+    {"surface": "καθ’", "lemma": "κατά", "morph": "preposition", "n": 12, "matthew_count": 37, "gloss": "against (with genitive)"},
+    {"surface": "ὑμῶν", "lemma": "σύ", "morph": "personal pronoun genitive plural", "n": 13, "matthew_count": 456, "gloss": "you (plural)"},
+    {"surface": "ψευδόμενοι", "lemma": "ψεύδομαι", "morph": "verb present middle participle nominative plural masculine", "n": 14, "matthew_count": 1, "gloss": "lying (manner: falsely)"},
+    {"surface": "ἕνεκεν", "lemma": "ἕνεκεν", "morph": "preposition", "n": 15, "matthew_count": 6, "gloss": "for the sake of, on account of"},
+    {"surface": "ἐμοῦ", "lemma": "ἐγώ", "morph": "personal pronoun genitive singular", "n": 16, "matthew_count": 261, "gloss": "me (rendered 'my sake')"}
+   ],
+   "literal": "Blessed are you when they insult you and persecute and say every evil against you, lying, for the sake of me.",
+   "rendering": "Blessed are you when [people] insult you, persecute you, and falsely say every kind of evil against you for my sake.",
+   "supplied": [
+    {"text": "people", "reason": "The Greek verbs have an unstated, indefinite third-person plural subject. 'People' makes the English clear instead of using a bare 'they' with no antecedent."}
+   ],
+   "ambiguities": [
+    {
+     "words": "ψευδόμενοι",
+     "options": ["qualifies only εἴπωσιν (they say evil falsely)", "qualifies all three actions"],
+     "choice": "qualifies the speaking: 'falsely say'",
+     "reason": "The participle stands next to the speech clause. Lying describes speech, not insulting or persecuting."
+    },
+    {
+     "words": "ἕνεκεν ἐμοῦ",
+     "options": ["covers all three actions", "covers only the false speech"],
+     "choice": "covers all three actions; placed at the end, as in the Greek",
+     "reason": "It parallels ἕνεκεν δικαιοσύνης in 5:10, which gives the ground of the whole persecution. The end position in English lets it apply to the whole series."
+    }
+   ],
+   "variants": [
+    {"unit": "πονηρόν (+ ῥῆμα)", "note": "SBLGNT, with WH, Treg, and NA28, reads πᾶν πονηρόν, 'every kind of evil'. RP adds ῥῆμα, 'every evil word'. The meaning is essentially the same, since the context is speech. These are printed editions, not manuscripts; weighing the manuscript evidence would need a manuscript source. The SBLGNT reading is translated."}
+   ],
+   "notes": [
+    "The address shifts from third person (5:3-10) to second person plural. 'You' is plural throughout 5:11-16.",
+    "Key term: ἕνεκεν is rendered 'for ... sake' here and in 5:10. Jesus makes loyalty to himself the ground of blessing, parallel to righteousness in 5:10.",
+    "The three καί-joined verbs are rendered as a series with a serial comma, to avoid piling up 'and'. The object of διώξωσιν is understood from ὑμᾶς and is not bracketed, because English repeats the pronoun as a function word."
+   ],
+   "aids": ["aids/ch05-01.md (ὀνειδίζω, διώκω, πονηρός, κατά, ψεύδομαι, ἕνεκεν)", "source/sblgnt_Matt_apparatus.txt"],
+   "self_check": "Every token is accounted for. Second person plural is used. The aorist subjunctives after ὅταν are rendered as general 'when'. 'People' is bracketed. The variant is recorded. The apparatus marker is not in the English."
+  },
+  {
+   "ref": "5:12",
+   "greek": "χαίρετε καὶ ἀγαλλιᾶσθε, ὅτι ὁ μισθὸς ὑμῶν πολὺς ἐν τοῖς οὐρανοῖς· οὕτως γὰρ ἐδίωξαν τοὺς προφήτας τοὺς πρὸ ὑμῶν.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "χαίρετε", "lemma": "χαίρω", "morph": "verb 2nd present active imperative plural", "n": 1, "matthew_count": 6, "gloss": "rejoice (plural command)"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 2, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "ἀγαλλιᾶσθε", "lemma": "ἀγαλλιάω", "morph": "verb 2nd present middle imperative plural", "n": 3, "matthew_count": 1, "gloss": "exult, be overjoyed"},
+    {"surface": "ὅτι", "lemma": "ὅτι", "morph": "conjunction", "n": 4, "matthew_count": 141, "gloss": "because"},
+    {"surface": "ὁ", "lemma": "ὁ", "morph": "article nominative singular masculine", "n": 5, "matthew_count": 2782, "gloss": "the (rendered by 'your')"},
+    {"surface": "μισθὸς", "lemma": "μισθός", "morph": "noun nominative singular masculine", "n": 6, "matthew_count": 10, "gloss": "reward, wages"},
+    {"surface": "ὑμῶν", "lemma": "σύ", "morph": "personal pronoun genitive plural", "n": 7, "matthew_count": 456, "gloss": "your (plural)"},
+    {"surface": "πολὺς", "lemma": "πολύς", "morph": "adjective nominative singular masculine", "n": 8, "matthew_count": 61, "gloss": "great, much (predicate; no verb)"},
+    {"surface": "ἐν", "lemma": "ἐν", "morph": "preposition", "n": 9, "matthew_count": 292, "gloss": "in"},
+    {"surface": "τοῖς", "lemma": "ὁ", "morph": "article dative plural masculine", "n": 10, "matthew_count": 2782, "gloss": "the (not rendered)"},
+    {"surface": "οὐρανοῖς", "lemma": "οὐρανός", "morph": "noun dative plural masculine", "n": 11, "matthew_count": 82, "gloss": "heavens (rendered 'heaven')"},
+    {"surface": "οὕτως", "lemma": "οὕτω(ς)", "morph": "adverb", "n": 12, "matthew_count": 32, "gloss": "in the same way, thus"},
+    {"surface": "γὰρ", "lemma": "γάρ", "morph": "conjunction", "n": 13, "matthew_count": 124, "gloss": "for"},
+    {"surface": "ἐδίωξαν", "lemma": "διώκω", "morph": "verb 3rd aorist active indicative plural", "n": 14, "matthew_count": 6, "gloss": "they persecuted"},
+    {"surface": "τοὺς", "lemma": "ὁ", "morph": "article accusative plural masculine", "n": 15, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "προφήτας", "lemma": "προφήτης", "morph": "noun accusative plural masculine", "n": 16, "matthew_count": 37, "gloss": "prophets"},
+    {"surface": "τοὺς", "lemma": "ὁ", "morph": "article accusative plural masculine", "n": 17, "matthew_count": 2782, "gloss": "the (ones) (attributive article; rendered by placing 'before you' after 'prophets')"},
+    {"surface": "πρὸ", "lemma": "πρό", "morph": "preposition", "n": 18, "matthew_count": 5, "gloss": "before (in time)"},
+    {"surface": "ὑμῶν", "lemma": "σύ", "morph": "personal pronoun genitive plural", "n": 19, "matthew_count": 456, "gloss": "you (plural)"}
+   ],
+   "literal": "Rejoice and exult, because your reward great in the heavens; for thus they persecuted the prophets, the ones before you.",
+   "rendering": "Rejoice and be overjoyed, because your reward [is] great in heaven; for in the same way they persecuted the prophets before you.",
+   "supplied": [
+    {"text": "is", "reason": "The Greek clause ὁ μισθὸς ὑμῶν πολύς has no verb, so English needs the implied copula."}
+   ],
+   "ambiguities": [
+    {
+     "words": "ὁ μισθὸς ὑμῶν",
+     "options": ["reward", "wages, pay"],
+     "choice": "reward",
+     "reason": "Dodson gives both 'wages' and 'reward'. The context is God's response to faithful suffering, not payment for work, so 'reward' fits. The English does not say whether it is earned or gracious, and none is added (profile 9: no doctrine added)."
+    },
+    {
+     "words": "τοὺς πρὸ ὑμῶν",
+     "options": ["the prophets who lived before you (time)", "the prophets who stood before you in the same role"],
+     "choice": "time: 'the prophets before you'",
+     "reason": "Dodson notes the time sense of πρό. The comparison puts the disciples in the line of the prophets."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "The subject of ἐδίωξαν is unstated ('they'), the same kind of persecutors as in 5:11. It is not bracketed, because the verb ending carries it.",
+    "Key term: οὕτως is rendered 'in the same way' here and in 5:16.",
+    "Key term: χαίρω is rendered 'rejoice' and ἀγαλλιάω 'be overjoyed', so the two Greek verbs stay distinct."
+   ],
+   "aids": ["aids/ch05-01.md (χαίρω, ἀγαλλιάω, μισθός, πολύς, οὕτως, προφήτης, πρό)"],
+   "self_check": "Every token is accounted for. The imperatives are plural, and 'your' and 'you' are plural. The aorist is simple past. 'Is' is bracketed. γάρ is rendered 'for'. No apparatus entry."
+  },
+  {
+   "ref": "5:13",
+   "greek": "Ὑμεῖς ἐστε τὸ ἅλας τῆς γῆς· ἐὰν δὲ τὸ ἅλας μωρανθῇ, ἐν τίνι ἁλισθήσεται; εἰς οὐδὲν ἰσχύει ἔτι εἰ μὴ ⸂βληθὲν ἔξω⸃ καταπατεῖσθαι ὑπὸ τῶν ἀνθρώπων.",
+   "absent_from_base_text": false,
+   "apparatus": [
+    "13 βληθὲν ἔξω WH Treg NA28 ] βληθῆναι ἔξω καὶ RP"
+   ],
+   "trace": [
+    {"surface": "Ὑμεῖς", "lemma": "σύ", "morph": "personal pronoun nominative plural", "n": 1, "matthew_count": 456, "gloss": "you (plural; stated, emphatic)"},
+    {"surface": "ἐστε", "lemma": "εἰμί", "morph": "verb 2nd present active indicative plural", "n": 2, "matthew_count": 289, "gloss": "are"},
+    {"surface": "τὸ", "lemma": "ὁ", "morph": "article nominative singular neuter", "n": 3, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "ἅλας", "lemma": "ἅλας", "morph": "noun nominative singular neuter", "n": 4, "matthew_count": 2, "gloss": "salt"},
+    {"surface": "τῆς", "lemma": "ὁ", "morph": "article genitive singular feminine", "n": 5, "matthew_count": 2782, "gloss": "of the"},
+    {"surface": "γῆς", "lemma": "γῆ", "morph": "noun genitive singular feminine", "n": 6, "matthew_count": 43, "gloss": "earth"},
+    {"surface": "ἐὰν", "lemma": "ἐάν", "morph": "conjunction", "n": 7, "matthew_count": 61, "gloss": "if (third-class condition)"},
+    {"surface": "δὲ", "lemma": "δέ", "morph": "conjunction", "n": 8, "matthew_count": 493, "gloss": "but"},
+    {"surface": "τὸ", "lemma": "ὁ", "morph": "article nominative singular neuter", "n": 9, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "ἅλας", "lemma": "ἅλας", "morph": "noun nominative singular neuter", "n": 10, "matthew_count": 2, "gloss": "salt"},
+    {"surface": "μωρανθῇ", "lemma": "μωραίνω", "morph": "verb 3rd aorist passive subjunctive singular", "n": 11, "matthew_count": 1, "gloss": "becomes tasteless / is made foolish"},
+    {"surface": "ἐν", "lemma": "ἐν", "morph": "preposition", "n": 12, "matthew_count": 292, "gloss": "with, by (means; rendered within 'how')"},
+    {"surface": "τίνι", "lemma": "τίς", "morph": "interrogative/indefinite pronoun dative singular neuter", "n": 13, "matthew_count": 89, "gloss": "what (with ἐν: by what means, how)"},
+    {"surface": "ἁλισθήσεται", "lemma": "ἁλίζω", "morph": "verb 3rd future passive indicative singular", "n": 14, "matthew_count": 1, "gloss": "will it be salted, made salty"},
+    {"surface": "εἰς", "lemma": "εἰς", "morph": "preposition", "n": 15, "matthew_count": 218, "gloss": "for (with οὐδέν: for nothing)"},
+    {"surface": "οὐδὲν", "lemma": "οὐδείς", "morph": "adjective accusative singular neuter", "n": 16, "matthew_count": 19, "gloss": "nothing (with ἔτι: no longer ... for anything)"},
+    {"surface": "ἰσχύει", "lemma": "ἰσχύω", "morph": "verb 3rd present active indicative singular", "n": 17, "matthew_count": 4, "gloss": "it is strong, it is of use, it is good"},
+    {"surface": "ἔτι", "lemma": "ἔτι", "morph": "adverb", "n": 18, "matthew_count": 8, "gloss": "still, any longer"},
+    {"surface": "εἰ", "lemma": "εἰ", "morph": "conjunction", "n": 19, "matthew_count": 55, "gloss": "if (with μή: except)"},
+    {"surface": "μὴ", "lemma": "μή", "morph": "adverb", "n": 20, "matthew_count": 128, "gloss": "not (with εἰ: except)"},
+    {"surface": "βληθὲν", "lemma": "βάλλω", "morph": "verb aorist passive participle nominative singular neuter", "n": 21, "matthew_count": 34, "gloss": "having been thrown (attendant to the infinitive: to be thrown ... and)"},
+    {"surface": "ἔξω", "lemma": "ἔξω", "morph": "adverb", "n": 22, "matthew_count": 9, "gloss": "out, outside"},
+    {"surface": "καταπατεῖσθαι", "lemma": "καταπατέω", "morph": "verb present passive infinitive", "n": 23, "matthew_count": 2, "gloss": "to be trampled underfoot"},
+    {"surface": "ὑπὸ", "lemma": "ὑπό", "morph": "preposition", "n": 24, "matthew_count": 28, "gloss": "by (agent)"},
+    {"surface": "τῶν", "lemma": "ὁ", "morph": "article genitive plural masculine", "n": 25, "matthew_count": 2782, "gloss": "the (generic; not rendered)"},
+    {"surface": "ἀνθρώπων", "lemma": "ἄνθρωπος", "morph": "noun genitive plural masculine", "n": 26, "matthew_count": 115, "gloss": "people, human beings"}
+   ],
+   "literal": "You are the salt of the earth; but if the salt becomes foolish, by what will it be salted? For nothing is it strong any longer except, having been thrown out, to be trampled by the people.",
+   "rendering": "\"You are the salt of the earth. But if the salt loses its taste, how will it be made salty [again]? It is no longer good for anything except to be thrown out and trampled underfoot by people.",
+   "supplied": [
+    {"text": "again", "reason": "The question asks how salt that has lost its saltiness could be salted. 'Again' makes the sense of restoring it explicit, following the choice recorded in the ambiguities."}
+   ],
+   "ambiguities": [
+    {
+     "words": "ἐν τίνι ἁλισθήσεται",
+     "options": ["how will the salt itself be made salty again (it cannot be restored)", "with what will [the earth / things] be salted (if the salt fails, nothing else will season the world)"],
+     "choice": "the salt itself: 'how will it be made salty again?'",
+     "reason": "The nearest singular subject is τὸ ἅλας, and the next sentence ('it is no longer good for anything') keeps the salt as subject. The other reading is possible and is recorded here."
+    },
+    {
+     "words": "μωρανθῇ",
+     "options": ["loses its taste / becomes tasteless", "becomes foolish"],
+     "choice": "loses its taste",
+     "reason": "Dodson gives both senses, (a) 'make foolish' and (b) 'taint, be tasteless'. In a salt image the physical sense is needed for the English to make sense. The 'foolish' sense, which bears on disciples, is kept in a note."
+    }
+   ],
+   "variants": [
+    {"unit": "βληθὲν ἔξω (βληθῆναι ἔξω καὶ)", "note": "SBLGNT, with WH, Treg, and NA28, has the participle βληθέν ('having been thrown out') before the infinitive. RP has the infinitive βληθῆναι ἔξω καί ('to be thrown out and'). The English meaning is the same: 'thrown out and trampled'. These are printed editions, not manuscripts; weighing the manuscript evidence would need a manuscript source. The SBLGNT reading is translated."}
+   ],
+   "notes": [
+    "Wordplay: μωραίνω also means 'make foolish' (compare Ro 1:22 and 1Co 1:20 in the aids' list). Saltless salt hints at disciples who become foolish and useless. The English gives the image's sense, and this note records the double sense.",
+    "The stated Ὑμεῖς is emphatic: you, the persecuted disciples just described. The English cannot mark this without awkwardness. It opens a new paragraph, so the quotation mark is reopened under project style.",
+    "Key term: γῆ is 'earth' (as in 5:5). Plural ἄνθρωποι is 'people'.",
+    "Ancient salt was often impure, and the salt part could leach out. This is background knowledge, unverified, and it is not used in the English."
+   ],
+   "aids": ["aids/ch05-01.md (ἅλας, μωραίνω, ἁλίζω, ἰσχύω, ἔτι, βάλλω, ἔξω, καταπατέω, ἄνθρωπος)", "source/sblgnt_Matt_apparatus.txt"],
+   "self_check": "Every token is accounted for. Plural 'you'. The third-class condition is kept as 'if'. εἰ μή is rendered 'except', and the negation with ἔτι 'no longer'. The participle and infinitive both apply to the salt. The passive and the agent 'by people' are kept. 'Again' is bracketed. The variant is recorded. The apparatus markers are not in the English. Remaining uncertainty: the subject of ἁλισθήσεται."
+  },
+  {
+   "ref": "5:14",
+   "greek": "Ὑμεῖς ἐστε τὸ φῶς τοῦ κόσμου. οὐ δύναται πόλις κρυβῆναι ἐπάνω ὄρους κειμένη·",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "Ὑμεῖς", "lemma": "σύ", "morph": "personal pronoun nominative plural", "n": 1, "matthew_count": 456, "gloss": "you (plural; emphatic)"},
+    {"surface": "ἐστε", "lemma": "εἰμί", "morph": "verb 2nd present active indicative plural", "n": 2, "matthew_count": 289, "gloss": "are"},
+    {"surface": "τὸ", "lemma": "ὁ", "morph": "article nominative singular neuter", "n": 3, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "φῶς", "lemma": "φῶς", "morph": "noun nominative singular neuter", "n": 4, "matthew_count": 7, "gloss": "light"},
+    {"surface": "τοῦ", "lemma": "ὁ", "morph": "article genitive singular masculine", "n": 5, "matthew_count": 2782, "gloss": "of the"},
+    {"surface": "κόσμου", "lemma": "κόσμος", "morph": "noun genitive singular masculine", "n": 6, "matthew_count": 8, "gloss": "world"},
+    {"surface": "οὐ", "lemma": "οὐ", "morph": "adverb", "n": 7, "matthew_count": 198, "gloss": "not"},
+    {"surface": "δύναται", "lemma": "δύναμαι", "morph": "verb 3rd present middle indicative singular", "n": 8, "matthew_count": 27, "gloss": "is able, can"},
+    {"surface": "πόλις", "lemma": "πόλις", "morph": "noun nominative singular feminine", "n": 9, "matthew_count": 27, "gloss": "a city"},
+    {"surface": "κρυβῆναι", "lemma": "κρύπτω", "morph": "verb aorist passive infinitive", "n": 10, "matthew_count": 7, "gloss": "to be hidden"},
+    {"surface": "ἐπάνω", "lemma": "ἐπάνω", "morph": "preposition", "n": 11, "matthew_count": 8, "gloss": "on top of"},
+    {"surface": "ὄρους", "lemma": "ὄρος", "morph": "noun genitive singular neuter", "n": 12, "matthew_count": 16, "gloss": "mountain (with ἐπάνω: mountaintop)"},
+    {"surface": "κειμένη", "lemma": "κεῖμαι", "morph": "verb present middle participle nominative singular feminine", "n": 13, "matthew_count": 3, "gloss": "lying, situated, set (adjectival, modifying πόλις)"}
+   ],
+   "literal": "You are the light of the world. A city cannot be hidden on top of a mountain lying.",
+   "rendering": "\"You are the light of the world. A city set on a mountaintop cannot be hidden.",
+   "supplied": [],
+   "ambiguities": [
+    {
+     "words": "ἐπάνω ὄρους",
+     "options": ["on a mountaintop", "on a hill"],
+     "choice": "on a mountaintop",
+     "reason": "Same lemma as 5:1 (τὸ ὄρος), where Jesus is speaking from a mountain. 'Mountain' keeps that verbal link, and 'top' renders ἐπάνω. Dodson allows 'hill' as well."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "The stated Ὑμεῖς is emphatic, as in 5:13. This is a new paragraph (light), so the quotation mark is reopened.",
+    "Key term: ὄρος is rendered 'mountain' (5:1, 5:14). φῶς is 'light' (5:14, 5:16).",
+    "The participle κειμένη is adjectival ('set'). It is moved next to 'city' for natural English."
+   ],
+   "aids": ["aids/ch05-01.md (φῶς, κόσμος, δύναμαι, πόλις, κρύπτω, ἐπάνω, ὄρος, κεῖμαι)"],
+   "self_check": "Every token is accounted for. The negation applies to 'can'. The passive infinitive is rendered 'be hidden'. Plural 'you'. No supplied words. No apparatus entry."
+  },
+  {
+   "ref": "5:15",
+   "greek": "οὐδὲ καίουσιν λύχνον καὶ τιθέασιν αὐτὸν ὑπὸ τὸν μόδιον ἀλλʼ ἐπὶ τὴν λυχνίαν, καὶ λάμπει πᾶσιν τοῖς ἐν τῇ οἰκίᾳ.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "οὐδὲ", "lemma": "οὐδέ", "morph": "conjunction", "n": 1, "matthew_count": 27, "gloss": "nor, and not"},
+    {"surface": "καίουσιν", "lemma": "καίω", "morph": "verb 3rd present active indicative plural", "n": 2, "matthew_count": 2, "gloss": "they light (indefinite 'they': people)"},
+    {"surface": "λύχνον", "lemma": "λύχνος", "morph": "noun accusative singular masculine", "n": 3, "matthew_count": 2, "gloss": "a lamp"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 4, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "τιθέασιν", "lemma": "τίθημι", "morph": "verb 3rd present active indicative plural", "n": 5, "matthew_count": 5, "gloss": "they put, place"},
+    {"surface": "αὐτὸν", "lemma": "αὐτός", "morph": "personal pronoun accusative singular masculine", "n": 6, "matthew_count": 918, "gloss": "it (the lamp)"},
+    {"surface": "ὑπὸ", "lemma": "ὑπό", "morph": "preposition", "n": 7, "matthew_count": 28, "gloss": "under (with accusative)"},
+    {"surface": "τὸν", "lemma": "ὁ", "morph": "article accusative singular masculine", "n": 8, "matthew_count": 2782, "gloss": "the (generic; rendered 'a')"},
+    {"surface": "μόδιον", "lemma": "μόδιος", "morph": "noun accusative singular masculine", "n": 9, "matthew_count": 1, "gloss": "grain measure, measuring basket"},
+    {"surface": "ἀλλ’", "lemma": "ἀλλά", "morph": "conjunction", "n": 10, "matthew_count": 37, "gloss": "but, instead"},
+    {"surface": "ἐπὶ", "lemma": "ἐπί", "morph": "preposition", "n": 11, "matthew_count": 123, "gloss": "on (with accusative)"},
+    {"surface": "τὴν", "lemma": "ὁ", "morph": "article accusative singular feminine", "n": 12, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "λυχνίαν", "lemma": "λυχνία", "morph": "noun accusative singular feminine", "n": 13, "matthew_count": 1, "gloss": "lampstand"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 14, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "λάμπει", "lemma": "λάμπω", "morph": "verb 3rd present active indicative singular", "n": 15, "matthew_count": 3, "gloss": "it shines, gives light"},
+    {"surface": "πᾶσιν", "lemma": "πᾶς", "morph": "adjective dative plural masculine", "n": 16, "matthew_count": 129, "gloss": "for all, everyone (dative of advantage)"},
+    {"surface": "τοῖς", "lemma": "ὁ", "morph": "article dative plural masculine", "n": 17, "matthew_count": 2782, "gloss": "the ones (rendered within 'everyone')"},
+    {"surface": "ἐν", "lemma": "ἐν", "morph": "preposition", "n": 18, "matthew_count": 292, "gloss": "in"},
+    {"surface": "τῇ", "lemma": "ὁ", "morph": "article dative singular feminine", "n": 19, "matthew_count": 2782, "gloss": "the"},
+    {"surface": "οἰκίᾳ", "lemma": "οἰκία", "morph": "noun dative singular feminine", "n": 20, "matthew_count": 25, "gloss": "house"}
+   ],
+   "literal": "Nor do they light a lamp and put it under the measuring basket but on the lampstand, and it shines for all the ones in the house.",
+   "rendering": "Nor do [people] light a lamp and put it under a basket; instead [they put it] on the lampstand, and it shines for everyone in the house.",
+   "supplied": [
+    {"text": "people", "reason": "The Greek has an indefinite third-person plural subject ('they' = people in general). English needs a stated subject for clarity."},
+    {"text": "they put it", "reason": "The Greek ἀλλ' ἐπὶ τὴν λυχνίαν depends on the earlier τιθέασιν αὐτόν. Repeating the verb in English keeps the negation from seeming to extend over 'on the lampstand'."}
+   ],
+   "ambiguities": [
+    {
+     "words": "ὑπὸ τὸν μόδιον",
+     "options": ["under a basket", "under a grain measure", "under a bowl"],
+     "choice": "under a basket",
+     "reason": "A μόδιος was a container for measuring grain (Dodson: a dry measure of nearly two English gallons, approximate). 'Basket' gives a household container a reader can picture. The Greek article is generic, so English 'a'. The exact form of the container is uncertain."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "Image: μόδιος is literally a grain measure (about two gallons, approximate, per Dodson). 'Basket' renders it as a common container. No modern unit is substituted.",
+    "Key term: λάμπω is rendered 'shine' here and in 5:16 ('let ... shine'), so the link between lamp and disciples stays visible."
+   ],
+   "aids": ["aids/ch05-01.md (καίω, λύχνος, τίθημι, μόδιος, λυχνία, λάμπω, οἰκία)"],
+   "self_check": "Every token is accounted for. οὐδέ negates both lighting-and-hiding verbs together, and ἀλλά shifts to the positive. The presents are gnomic (general truth). Both supplied phrases are bracketed and recorded. Read aloud, the sentence is clear. No apparatus entry."
+  },
+  {
+   "ref": "5:16",
+   "greek": "οὕτως λαμψάτω τὸ φῶς ὑμῶν ἔμπροσθεν τῶν ἀνθρώπων, ὅπως ἴδωσιν ὑμῶν τὰ καλὰ ἔργα καὶ δοξάσωσιν τὸν πατέρα ὑμῶν τὸν ἐν τοῖς οὐρανοῖς.",
+   "absent_from_base_text": false,
+   "apparatus": [],
+   "trace": [
+    {"surface": "οὕτως", "lemma": "οὕτω(ς)", "morph": "adverb", "n": 1, "matthew_count": 32, "gloss": "in the same way, thus"},
+    {"surface": "λαμψάτω", "lemma": "λάμπω", "morph": "verb 3rd aorist active imperative singular", "n": 2, "matthew_count": 3, "gloss": "let it shine (third-person command)"},
+    {"surface": "τὸ", "lemma": "ὁ", "morph": "article nominative singular neuter", "n": 3, "matthew_count": 2782, "gloss": "the (rendered by 'your')"},
+    {"surface": "φῶς", "lemma": "φῶς", "morph": "noun nominative singular neuter", "n": 4, "matthew_count": 7, "gloss": "light"},
+    {"surface": "ὑμῶν", "lemma": "σύ", "morph": "personal pronoun genitive plural", "n": 5, "matthew_count": 456, "gloss": "your (plural)"},
+    {"surface": "ἔμπροσθεν", "lemma": "ἔμπροσθεν", "morph": "preposition", "n": 6, "matthew_count": 18, "gloss": "before, in front of"},
+    {"surface": "τῶν", "lemma": "ὁ", "morph": "article genitive plural masculine", "n": 7, "matthew_count": 2782, "gloss": "the (generic; not rendered)"},
+    {"surface": "ἀνθρώπων", "lemma": "ἄνθρωπος", "morph": "noun genitive plural masculine", "n": 8, "matthew_count": 115, "gloss": "people"},
+    {"surface": "ὅπως", "lemma": "ὅπως", "morph": "conjunction", "n": 9, "matthew_count": 17, "gloss": "so that (purpose)"},
+    {"surface": "ἴδωσιν", "lemma": "ὁράω", "morph": "verb 3rd aorist active subjunctive plural", "n": 10, "matthew_count": 73, "gloss": "they may see"},
+    {"surface": "ὑμῶν", "lemma": "σύ", "morph": "personal pronoun genitive plural", "n": 11, "matthew_count": 456, "gloss": "your (plural; fronted)"},
+    {"surface": "τὰ", "lemma": "ὁ", "morph": "article accusative plural neuter", "n": 12, "matthew_count": 2782, "gloss": "the (rendered by 'your')"},
+    {"surface": "καλὰ", "lemma": "καλός", "morph": "adjective accusative plural neuter", "n": 13, "matthew_count": 21, "gloss": "good, noble"},
+    {"surface": "ἔργα", "lemma": "ἔργον", "morph": "noun accusative plural neuter", "n": 14, "matthew_count": 6, "gloss": "deeds, works"},
+    {"surface": "καὶ", "lemma": "καί", "morph": "conjunction", "n": 15, "matthew_count": 1174, "gloss": "and"},
+    {"surface": "δοξάσωσιν", "lemma": "δοξάζω", "morph": "verb 3rd aorist active subjunctive plural", "n": 16, "matthew_count": 4, "gloss": "they may glorify"},
+    {"surface": "τὸν", "lemma": "ὁ", "morph": "article accusative singular masculine", "n": 17, "matthew_count": 2782, "gloss": "the (rendered by 'your')"},
+    {"surface": "πατέρα", "lemma": "πατήρ", "morph": "noun accusative singular masculine", "n": 18, "matthew_count": 63, "gloss": "Father"},
+    {"surface": "ὑμῶν", "lemma": "σύ", "morph": "personal pronoun genitive plural", "n": 19, "matthew_count": 456, "gloss": "your (plural)"},
+    {"surface": "τὸν", "lemma": "ὁ", "morph": "article accusative singular masculine", "n": 20, "matthew_count": 2782, "gloss": "the (one) (attributive article; rendered by placing 'in heaven' after 'Father')"},
+    {"surface": "ἐν", "lemma": "ἐν", "morph": "preposition", "n": 21, "matthew_count": 292, "gloss": "in"},
+    {"surface": "τοῖς", "lemma": "ὁ", "morph": "article dative plural masculine", "n": 22, "matthew_count": 2782, "gloss": "the (not rendered)"},
+    {"surface": "οὐρανοῖς", "lemma": "οὐρανός", "morph": "noun dative plural masculine", "n": 23, "matthew_count": 82, "gloss": "heavens (rendered 'heaven')"}
+   ],
+   "literal": "Thus let shine your light before the people, so that they may see your good works and may glorify your Father, the one in the heavens.",
+   "rendering": "In the same way, let your light shine before people, so that they may see your good deeds and glorify your Father in heaven.",
+   "supplied": [],
+   "ambiguities": [
+    {
+     "words": "λαμψάτω",
+     "options": ["command: make sure your light shines", "permission: allow your light to shine"],
+     "choice": "command, rendered 'let your light shine'",
+     "reason": "It is a third-person imperative that concludes the lamp image, so it is an instruction. English 'let ...' is the usual form for a third-person command, and in context it does not read as mere permission."
+    },
+    {
+     "words": "τὰ καλὰ ἔργα",
+     "options": ["good deeds", "good works"],
+     "choice": "good deeds",
+     "reason": "Here the phrase means visible actions others can see. 'Deeds' is clear to a general reader. 'Works' could pull in the later debate over faith and works from Paul's letters, which the lexical method warns against reading into Matthew. The tradition's term is not allowed to decide the English (profile 3)."
+    },
+    {
+     "words": "δοξάσωσιν",
+     "options": ["glorify", "praise", "give honor to"],
+     "choice": "glorify",
+     "reason": "Dodson: 'glorify, honor'. 'Glorify' is clear and keeps the term recognizable across Matthew (profile 7)."
+    }
+   ],
+   "variants": [],
+   "notes": [
+    "Capitalization: 'Father' is capitalized as a title for God, which is how God is identified here ('your Father in heaven'). Pronouns remain lowercase by project style. The capital carries the identification, which the context makes certain.",
+    "Key term: οὐρανοί (plural) is rendered 'heaven' in the phrases 'kingdom of heaven' and 'in heaven' (5:3, 5:10, 5:12, 5:16).",
+    "Key term: ἄνθρωποι (plural, generic) is rendered 'people' (5:13, 5:16). Gender: the referent is human beings in general, and 'people' neither widens nor narrows it.",
+    "The purpose clause goes beyond being seen: the goal is that others glorify the Father, not the disciples."
+   ],
+   "aids": ["aids/ch05-01.md (λάμπω, φῶς, ἔμπροσθεν, ὅπως, καλός, ἔργον, δοξάζω, πατήρ, οὐρανός)"],
+   "self_check": "Every token is accounted for. 'Your' and 'you' are plural throughout. The third-person imperative is taken as a command. ὅπως marks purpose. Both subjunctives are rendered with 'may'. οὕτως is rendered 'in the same way', as in 5:12. No supplied words. No apparatus entry. Whole passage: every content word maps to a token or a bracket. Nothing from Luke 6 was imported. The speech is opened at 5:3, reopened at the 5:13 and 5:14 paragraphs, and left open because the discourse continues."
+  }
+ ]
+}

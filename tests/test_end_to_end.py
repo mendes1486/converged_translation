@@ -68,13 +68,12 @@ class Model:
 
     def draft(self, agent, path):
         sheet = json.loads(path.read_text(encoding="utf-8"))
-        for verse in sheet["verses"]:
-            for token in verse["trace"]:
-                token["gloss"] = "gloss"
-            verse.update(literal="literal", rendering=drafted(agent, verse["ref"]),
-                         self_check="checked", aids=["Dodson"],
-                         variants=[{"unit": "u", "note": "editions differ"}])
-        path.write_text(json.dumps(sheet, ensure_ascii=False), encoding="utf-8")
+        path.with_name(path.stem + ".fill.json").write_text(json.dumps({"verses": [
+            {"ref": verse["ref"], "glosses": ["gloss"] * len(verse["trace"]),
+             "literal": "literal", "rendering": drafted(agent, verse["ref"]),
+             "self_check": "checked", "aids": ["Dodson"],
+             "variants": [{"unit": "u", "note": "editions differ"}]}
+            for verse in sheet["verses"]]}, ensure_ascii=False), encoding="utf-8")
 
     def compare(self, folder, words):
         entries = []

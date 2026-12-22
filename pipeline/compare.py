@@ -15,11 +15,22 @@ def norm(text):
     return " ".join(str(text).split())
 
 
+SLIM = ("ref", "absent_from_base_text", "literal", "rendering", "supplied", "ambiguities",
+        "variants", "notes")
+
+
+def slim(sheet):
+    """A draft without its word-by-word trace, for discussion: the debaters keep each other's
+    renderings, literal lines and recorded doubts; the Greek and the aids are in their folder."""
+    return {"profile": sheet.get("profile"),
+            "verses": [{k: v[k] for k in SLIM if k in v} for v in sheet["verses"]]}
+
+
 def passage_files(folder, drafts, ask, record=None):
     """Replace the workspace's passage/ folder, so nothing stale remains."""
     shutil.rmtree(folder / "passage", ignore_errors=True)
     (folder / "answer.json").unlink(missing_ok=True)
-    files = {f"drafts/{agent}": sheet for agent, sheet in drafts.items()}
+    files = {f"drafts/{agent}": slim(sheet) for agent, sheet in drafts.items()}
     files["ask"] = ask
     if record is not None:
         files["record"] = record

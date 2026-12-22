@@ -33,7 +33,7 @@ class FakeAsk:
         self.flags = {}
         self.confirm_rounds = {}
 
-    def __call__(self, folder, task, out_name, *, label, log_path=None, validate=None):
+    def __call__(self, folder, task, out_name, *, label, log_path=None, validate=None, prefix=""):
         folder = Path(folder)
         self.calls.append(label)
         read = lambda name: json.loads((folder / name).read_text(encoding="utf-8"))

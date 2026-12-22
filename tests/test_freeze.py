@@ -1,6 +1,7 @@
 """Freeze and render, on temporary folders."""
 import contextlib
 import io
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -26,8 +27,10 @@ class FreezeTest(unittest.TestCase):
         test_draft.Base.setUp(self)
         for agent in config.AGENTS:
             path = draft.workspace_path(agent, PASSAGE)
-            store.write_text(path, draft.pristine(PASSAGE, agent))
-            test_draft.fill(path)
+            original = draft.pristine(PASSAGE, agent)
+            sheet, found = draft.merge_fill(original, test_draft.fill_data(json.loads(original)))
+            assert not found, found
+            store.write_json(path, sheet)
 
     def manifest(self):
         return store.read_json(config.TRANSLATION / "drafts" / "manifest.json")

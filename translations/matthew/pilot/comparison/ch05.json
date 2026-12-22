@@ -1,0 +1,594 @@
+{
+ "chapter": 5,
+ "entries": [
+  {
+   "ref": "5:1",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "When [Jesus] saw the crowds, he went up onto the mountain. After he sat down, his disciples came to him.",
+    "jewish-context": "When he saw the crowds, he went up the mountain, and after he sat down, his disciples came to him.",
+    "catholic": "When he saw the crowds, he went up the mountain, and after he sat down his disciples came to him.",
+    "orthodox": "When he saw the crowds, he went up the mountain, and when he had sat down, his disciples came to him.",
+    "evangelical": "When he saw the crowds, he went up the mountain, and after he sat down, his disciples came to him.",
+    "classicist": "When he saw the crowds, he went up the mountain. After he sat down, his disciples came to him.",
+    "literary": "When he saw the crowds, he went up the mountain. And when he had sat down, his disciples came to him."
+   },
+   "difference": "One draft supplies the subject's name in brackets; the others leave the subject as the pronoun carried by the Greek. The other differences are only in punctuation and clause linking.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Unexpressed subject of ἀνέβη (Ἰδὼν ... ἀνέβη)",
+     "choices": [
+      "The subject is supplied explicitly as [Jesus]",
+      "The subject is left as 'he' with no name supplied"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:2",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Then he opened his mouth and began to teach them. He said:",
+    "jewish-context": "He opened his mouth and began to teach them, saying:",
+    "catholic": "And he opened his mouth and began to teach them, saying:",
+    "orthodox": "Then he opened his mouth and taught them, saying:",
+    "evangelical": "He opened his mouth and began to teach them, saying:",
+    "classicist": "He opened his mouth and taught them. He said:",
+    "literary": "Then he opened his mouth and taught them, saying:"
+   },
+   "difference": "The drafts differ on the aspect of the imperfect ἐδίδασκεν: some make it the start of the teaching, others give a simple past. Whether λέγων is rendered as 'saying' or as a separate 'He said' is a matter of style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Aspect of the imperfect ἐδίδασκεν",
+     "choices": [
+      "Inceptive: 'began to teach them'",
+      "Simple past: 'taught them'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:3",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "“Fortunate [are] the poor in spirit, because the kingdom of heaven is theirs.",
+    "jewish-context": "\"Blessed [are] the poor in spirit, for theirs is the kingdom of heaven.",
+    "catholic": "“Blessed [are] the poor in spirit, for theirs is the kingdom of heaven.",
+    "orthodox": "“Blessed [are] the poor in spirit, for theirs is the kingdom of heaven.",
+    "evangelical": "\"Blessed [are] the poor in spirit, because the kingdom of heaven is theirs.",
+    "classicist": "“Fortunate [are] the poor in spirit, because the kingdom of heaven belongs to them.",
+    "literary": "\"Blessed [are] the poor in spirit, for theirs is the kingdom of heaven."
+   },
+   "difference": "The drafts render μακάριοι either as 'Fortunate' or as 'Blessed'. 'For theirs is' and 'because ... is theirs / belongs to them' differ only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Emphasis of the fronted genitive αὐτῶν in ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν",
+     "choices": [
+      "Keep αὐτῶν in front so the emphasis falls on the possessors: 'for theirs is the kingdom of heaven'",
+      "Put the possessor last, which takes away the emphasis: 'because the kingdom of heaven is theirs / belongs to them'"
+     ],
+     "raised_by": [
+      "literary"
+     ],
+     "reasons": [
+      "literary: The Greek puts αὐτῶν before ἐστιν and the subject, so the stress falls on 'theirs': these people, and no one else, have the kingdom. It is the same kind of stress as the emphatic αὐτοί in each clause of 5:4-9. My profile (assumption 9) treats word order and emphasis as part of the meaning. The drafts split here, but the only point listed is μακάριοι. This clause also comes back word for word in 5:10 and frames the eight beatitudes, so the emphasis is part of the design."
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:4",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] those who mourn, because they will be comforted.",
+    "jewish-context": "Blessed [are] those who mourn, for they will be comforted.",
+    "catholic": "Blessed [are] those who mourn, for they will be comforted.",
+    "orthodox": "Blessed [are] those who mourn, for they will be comforted.",
+    "evangelical": "Blessed [are] those who mourn, because they will be comforted.",
+    "classicist": "Fortunate [are] those who mourn, because they will be comforted.",
+    "literary": "Blessed [are] those who mourn, for they will be comforted."
+   },
+   "difference": "The drafts render μακάριοι either as 'Fortunate' or as 'Blessed'. 'For' and 'because' are a style difference.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:5",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] the gentle, because they will inherit the land.",
+    "jewish-context": "Blessed [are] the humble, for they will inherit the land.",
+    "catholic": "Blessed [are] the meek, for they will inherit the earth.",
+    "orthodox": "Blessed [are] the meek, for they will inherit the earth.",
+    "evangelical": "Blessed [are] the gentle, because they will inherit the earth.",
+    "classicist": "Fortunate [are] the gentle, because they will inherit the land.",
+    "literary": "Blessed [are] the gentle, for they will inherit the earth."
+   },
+   "difference": "The drafts differ on μακάριοι ('Fortunate' or 'Blessed'), on the sense of πραεῖς ('gentle', 'humble' or 'meek') and on whether τὴν γῆν is 'the land' or 'the earth'.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Sense of οἱ πραεῖς",
+     "choices": [
+      "'the gentle'",
+      "'the humble'",
+      "'the meek'"
+     ]
+    },
+    {
+     "id": "p3",
+     "question": "Referent of τὴν γῆν",
+     "choices": [
+      "'the land'",
+      "'the earth'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:6",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] those who hunger and thirst for righteousness, because they will be satisfied.",
+    "jewish-context": "Blessed [are] those who hunger and thirst for righteousness, for they will be filled.",
+    "catholic": "Blessed [are] those who hunger and thirst for righteousness, for they will be satisfied.",
+    "orthodox": "Blessed [are] those who hunger and thirst for righteousness, for they will be filled.",
+    "evangelical": "Blessed [are] those who hunger and thirst for righteousness, because they will be filled.",
+    "classicist": "Fortunate [are] those who hunger and thirst for justice, because they will be filled.",
+    "literary": "Blessed [are] those who hunger and thirst for righteousness, for they will be filled."
+   },
+   "difference": "The drafts differ on μακάριοι ('Fortunate' or 'Blessed') and on whether τὴν δικαιοσύνην means 'righteousness' or 'justice'. 'Filled' and 'satisfied' differ only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Sense of τὴν δικαιοσύνην",
+     "choices": [
+      "'righteousness'",
+      "'justice'"
+     ]
+    },
+    {
+     "id": "p3",
+     "question": "Sense of χορτασθήσονται (future passive of χορτάζω) after πεινῶντες καὶ διψῶντες",
+     "choices": [
+      "'they will be filled' / 'fed', keeping the concrete image of eating until full",
+      "'they will be satisfied', a more abstract sense of contentment"
+     ],
+     "raised_by": [
+      "classicist",
+      "historical-critical",
+      "jewish-context",
+      "orthodox"
+     ],
+     "reasons": [
+      "historical-critical: χορτάζω is a feeding word. Matthew uses it of the crowds eating at the feedings (14:20, 15:33, 15:37), and the lexicon gives 'feed, satisfy, fatten'. Here it finishes the image of hungering and thirsting (πεινῶντες καὶ διψῶντες) in the same verse. 'Filled' keeps the bodily picture that the hunger image sets up. 'Satisfied' turns it into a general idea of contentment. Under profile 9 the concrete picture should stay where readers can still follow it. I would choose 'filled', with moderate confidence. The current point on 5:6 covers only μακάριοι and δικαιοσύνη, so this difference is not yet recorded.",
+      "jewish-context: The drafts split on this verb ('filled' in jewish-context, orthodox, evangelical, classicist and literary; 'satisfied' in historical-critical and catholic), but the points list only μακάριοι and δικαιοσύνη. Dodson glosses χορτάζω as 'feed, satisfy, fatten'. In Matthew the verb is used for crowds fed until full (14:20, 15:33, 15:37). Here it completes the hunger and thirst image with a passive, which implies God as the one who feeds. 'Satisfied' turns this into contentment and loses the picture of God feeding the hungry, which is a scriptural image (profile assumptions 2 and 9; I have not checked the Psalms and Isaiah parallels here). That is a difference in meaning, not just wording.",
+      "orthodox: The listed points cover μακάριοι and δικαιοσύνη only, but the drafts also split on the verb: historical-critical and catholic have 'satisfied', and the other five have 'filled'. χορτάζω is first of all a feeding word. It means to feed or fatten. Matthew uses it for the crowds who 'were filled' at the two miraculous feedings (14:20; 15:33, 37), and in Mk 7:27 it is used of children being fed. The beatitude keeps the image of food: πεινῶντες καὶ διψῶντες is answered by χορτασθήσονται. 'Filled' keeps that bodily picture and the link to the feedings, and the Church has long read those feedings as pointing to the eschatological banquet and to the Eucharist. 'Satisfied' turns the promise into a feeling of contentment. My profile (assumption 7) tells me to avoid wording that reduces such language to psychological terms. This is a difference in meaning, not just in wording, so it should be decided as a point.",
+      "classicist: The points list only μακάριοι and δικαιοσύνη, but the drafts split on this verb (historical-critical and catholic have 'satisfied'; the rest have 'filled'). χορτάζω is the ordinary verb for feeding animals and people until they are full (Dodson: feed, satisfy, fatten). Matthew uses it for the crowds who ate and were filled in 14:20 and 15:37. Here it completes the image of hunger and thirst that opens the verse. 'Filled' keeps that literal image and leaves the reader to work out the figure. 'Satisfied' works out the figure for the reader and drops the food picture. That is a difference in what the English says, not just in style (profile 6, 7)."
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:7",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] the merciful, because they will be shown mercy.",
+    "jewish-context": "Blessed [are] the merciful, for they will be shown mercy.",
+    "catholic": "Blessed [are] the merciful, for they will be shown mercy.",
+    "orthodox": "Blessed [are] the merciful, for they will be shown mercy.",
+    "evangelical": "Blessed [are] the merciful, because they will be shown mercy.",
+    "classicist": "Fortunate [are] the merciful, because they will be shown mercy.",
+    "literary": "Blessed [are] the merciful, for they will be shown mercy."
+   },
+   "difference": "The drafts render μακάριοι either as 'Fortunate' or as 'Blessed'. The rest differs only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:8",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] the pure in heart, because they will see God.",
+    "jewish-context": "Blessed [are] the pure in heart, for they will see God.",
+    "catholic": "Blessed [are] the pure in heart, for they will see God.",
+    "orthodox": "Blessed [are] the pure in heart, for they will see God.",
+    "evangelical": "Blessed [are] the pure in heart, because they will see God.",
+    "classicist": "Fortunate [are] the pure in heart, because they will see God.",
+    "literary": "Blessed [are] the pure in heart, for they will see God."
+   },
+   "difference": "The drafts render μακάριοι either as 'Fortunate' or as 'Blessed'. The rest differs only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:9",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] the peacemakers, because they will be called sons of God.",
+    "jewish-context": "Blessed [are] the peacemakers, for they will be called children of God.",
+    "catholic": "Blessed [are] the peacemakers, for they will be called children of God.",
+    "orthodox": "Blessed [are] the peacemakers, for they will be called sons of God.",
+    "evangelical": "Blessed [are] the peacemakers, because they will be called sons of God.",
+    "classicist": "Fortunate [are] the peacemakers, because they will be called sons of God.",
+    "literary": "Blessed [are] the peacemakers, for they will be called sons of God."
+   },
+   "difference": "The drafts differ on μακάριοι ('Fortunate' or 'Blessed') and on whether υἱοὶ θεοῦ is 'sons of God' or 'children of God'.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Sense of υἱοί in υἱοὶ θεοῦ",
+     "choices": [
+      "'sons of God'",
+      "'children of God'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:10",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Fortunate [are] those who have been persecuted because of righteousness, because the kingdom of heaven is theirs.",
+    "jewish-context": "Blessed [are] those who have been persecuted because of righteousness, for theirs is the kingdom of heaven.",
+    "catholic": "Blessed [are] those who have been persecuted for the sake of righteousness, for theirs is the kingdom of heaven.",
+    "orthodox": "Blessed [are] those who have been persecuted for the sake of righteousness, for theirs is the kingdom of heaven.",
+    "evangelical": "Blessed [are] those who have been persecuted for the sake of righteousness, because the kingdom of heaven is theirs.",
+    "classicist": "Fortunate [are] those who have been persecuted on account of justice, because the kingdom of heaven belongs to them.",
+    "literary": "Blessed [are] those who have been persecuted for the sake of righteousness, for theirs is the kingdom of heaven."
+   },
+   "difference": "The drafts differ on μακάριοι ('Fortunate' or 'Blessed') and on whether δικαιοσύνης means 'righteousness' or 'justice'. The renderings of ἕνεκεν ('because of', 'for the sake of', 'on account of') differ only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοι",
+     "choices": [
+      "'Fortunate'",
+      "'Blessed'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Sense of δικαιοσύνης",
+     "choices": [
+      "'righteousness'",
+      "'justice'"
+     ]
+    },
+    {
+     "id": "p3",
+     "question": "Force of ἕνεκεν in ἕνεκεν δικαιοσύνης",
+     "choices": [
+      "Cause, 'because of righteousness': they are persecuted on account of the righteous conduct they practise",
+      "Cause or purpose, 'for the sake of righteousness': they suffer on behalf of righteousness as a cause they serve"
+     ],
+     "raised_by": [
+      "catholic",
+      "classicist",
+      "historical-critical",
+      "jewish-context"
+     ],
+     "reasons": [
+      "historical-critical: The lexicon gives both 'for the sake of' and 'on account of' for ἕνεκεν. With διώκω in the perfect passive (οἱ δεδιωγμένοι), the plain sense is that the persecutors act because of the victims' righteousness, which is a cause. 'For the sake of' moves the focus onto the sufferer's own motive or cause, as if the suffering were a chosen service. The Greek here does not say that. The drafts split three ways ('because of', 'for the sake of', 'on account of'), and none of the points records this. I prefer the causal reading on grammatical grounds, with moderate confidence.",
+      "jewish-context: Dodson gives both 'on account of' and 'for the sake of' for ἕνεκεν. jewish-context and historical-critical have 'because of', classicist has 'on account of', and catholic, orthodox, evangelical and literary have 'for the sake of'. The points cover only μακάριοι and δικαιοσύνη. 'Because of' makes the persecution a reaction to their conduct, which fits δικαιοσύνη as doing God's will in Matthew (5:20, 6:1). 'For the sake of' suggests they suffer deliberately for a cause, much like martyrdom. Those are different pictures. Profile assumption 7 takes δικαιοσύνη as conduct, which favours the causal reading, but the difference should be recorded either way.",
+      "catholic: Dodson's entry for ἕνεκεν lists both 'for the sake of' and 'on account of'. The existing points cover μακάριοι and the noun δικαιοσύνη, but not the preposition. 'Because of' just names the cause. 'For the sake of' makes the sufferer loyal to righteousness. The phrase ἕνεκεν ἐμοῦ in 5:11 is built the same way, and Matthew's other uses of ἕνεκεν (10:39, 16:25, 19:29: losing life or leaving home ἕνεκεν ἐμοῦ / τοῦ ὀνόματός μου) point to that sense of loyalty. This is the reading the Church has received in the martyr tradition and the liturgy (profile 3, 6; background knowledge, unverified here). It should be recorded as a choice, not treated as a matter of wording.",
+      "classicist: This difference is missing from the points. Historical-critical and jewish-context have 'because of', the classicist has 'on account of', and catholic, orthodox, evangelical and literary have 'for the sake of'. ἕνεκεν covers both 'on account of' and 'for the sake of' (Dodson). With δεδιωγμένοι, the plain reading is causal: they were persecuted because of their justice or conduct. English 'for the sake of' adds a sense of deliberate devotion that the Greek does not require. That reading is possible, but the translation should not choose it silently (profile 6)."
+     ]
+    },
+    {
+     "id": "p4",
+     "question": "Emphasis of the fronted genitive αὐτῶν in ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν, and whether its wording repeats 5:3",
+     "choices": [
+      "'for theirs is the kingdom of heaven': the emphasis on 'theirs' is kept, and the words repeat 5:3 exactly",
+      "'because the kingdom of heaven is theirs / belongs to them': the emphasis is lost, and in some drafts the repeat of 5:3 changes its wording"
+     ],
+     "raised_by": [
+      "literary"
+     ],
+     "reasons": [
+      "literary: The Greek clause is the same as the one in 5:3, so it closes a frame that 5:3 opened. My profile says to keep repetition and framing and not to vary a repeated expression (assumptions 7 and 9). Fronting αὐτῶν puts the stress on the persecuted as the owners of the kingdom. The drafts differ both in this emphasis and in whether the frame can be heard, but the only points listed are μακάριοι and δικαιοσύνη."
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:11",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "“Fortunate are you when [people] insult you and persecute you and falsely say every kind of evil against you because of me.",
+    "jewish-context": "Blessed are you when [people] insult and persecute you and falsely say every kind of evil against you because of me.",
+    "catholic": "Blessed are you when [people] insult you and persecute you and falsely say every kind of evil against you for my sake.",
+    "orthodox": "Blessed are you when [people] insult and persecute you and falsely say every [kind of] evil against you for my sake.",
+    "evangelical": "Blessed are you when [people] insult you, persecute you, and falsely say every kind of evil against you for my sake.",
+    "classicist": "“You are fortunate when [people] insult you and persecute [you] and falsely say every kind of evil against you on account of me.",
+    "literary": "\"Blessed are you when they insult and persecute you and falsely say every kind of evil against you for my sake."
+   },
+   "difference": "The drafts render μακάριοι either as 'Fortunate' or as 'Blessed'. The other differences ('[people]' or 'they', 'because of me' or 'for my sake', how the verbs are listed) are only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of μακάριοί ἐστε",
+     "choices": [
+      "'Fortunate are you' / 'You are fortunate'",
+      "'Blessed are you'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Force of ἕνεκεν in ἕνεκεν ἐμοῦ",
+     "choices": [
+      "Cause, 'because of me': the hostility is aroused by their tie to Jesus as their teacher",
+      "Purpose or behalf, 'for my sake': they bear the hostility on Jesus' behalf"
+     ],
+     "raised_by": [
+      "catholic",
+      "classicist",
+      "historical-critical",
+      "jewish-context"
+     ],
+     "reasons": [
+      "historical-critical: This is the same question as in 5:10, now with a personal object. Here ἕνεκεν gives the reason the persecutors insult and persecute: the hearers belong to Jesus. In the parallel at Lk 6:22 (ἕνεκα τοῦ υἱοῦ τοῦ ἀνθρώπου) the expression is also causal. 'For my sake' can suggest suffering offered to Jesus as a benefit or act of devotion. Profile 9 warns against making the text sound more devotional than the evidence allows. The drafts split ('because of me', 'for my sake', 'on account of me'), and the only recorded point concerns μακάριοι. I prefer the causal reading, with moderate confidence. A related textual note: RP adds ῥῆμα after πονηρόν ('every evil word'). WH, Treg and NA28 lack it, and the addition looks like a copyist's clarification. It does not change which reading I prefer.",
+      "jewish-context: This is the same split as 5:10, and it is missing from the points. historical-critical, jewish-context and classicist have 'because of / on account of me'; catholic, orthodox, evangelical and literary have 'for my sake'. ἕνεκεν ἐμοῦ closes the series that matches ἕνεκεν δικαιοσύνης in 5:10, so the same choice should be made in both verses. 'Because of me' says the disciples are attacked for being attached to their teacher, the way a talmid is bound to a master (profile assumptions 2 and 3). 'For my sake' says they suffer on his behalf, which is a different relationship.",
+      "catholic: The drafts split here: historical-critical, jewish-context and classicist use causal wording, while the other four have 'for my sake'. The existing point covers only μακάριοί ἐστε. ἕνεκεν allows both senses (Dodson). The verse moves from ἕνεκεν δικαιοσύνης (5:10) to ἕνεκεν ἐμοῦ, putting Jesus where righteousness stood. Matthew repeats the phrase at 10:39 and 16:25 (ὁ ἀπολέσας τὴν ψυχὴν αὐτοῦ ἕνεκεν ἐμοῦ), where loyalty to Jesus is clearly meant. Profile 9 asks for the same wording wherever the Church hears a link between passages, and that favours keeping one rendering across these verses. Either way, the difference in meaning should be a recorded point.",
+      "classicist: This is the same split as in 5:10, and the points here do not record it. Historical-critical and jewish-context have 'because of me', the classicist has 'on account of me', and catholic, orthodox, evangelical and literary have 'for my sake'. The ἕνεκεν phrase follows verbs of insulting and persecuting, so it most naturally gives the cause. 'For my sake' implies a chosen act of loyalty, which comes from devotional use rather than from the Greek (profile 3, 6)."
+     ]
+    },
+    {
+     "id": "p3",
+     "question": "Rendering of the unexpressed third-person plural subject of ὀνειδίσωσιν ... διώξωσιν ... εἴπωσιν",
+     "choices": [
+      "Supply a generic subject: 'when [people] insult you'",
+      "Keep the Greek's unnamed 'they': 'when they insult you'. This 'they' matches the unnamed subject of ἐδίωξαν in 5:12 ('they persecuted the prophets')"
+     ],
+     "raised_by": [
+      "literary"
+     ],
+     "reasons": [
+      "literary: The Greek names no one, and in 5:12 the same unnamed third-person plural is the subject of ἐδίωξαν. Bare 'they' lets the reader hear that the people who persecute the disciples (διώξωσιν) are the same kind of people who persecuted the prophets (ἐδίωξαν). '[People]' turns them into a vague generic subject and breaks that link. My profile asks me to keep verbal links inside the speech and not to fill in what the text leaves unsaid (assumptions 6 and 9). The drafts differ on this, and it is not among the listed points."
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:12",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Rejoice and be overjoyed, because your reward [is] great in heaven. That is how they persecuted the prophets who came before you.",
+    "jewish-context": "Rejoice and exult, because your reward [is] great in heaven. For that is how they persecuted the prophets before you.",
+    "catholic": "Rejoice and exult, because your reward [is] great in heaven; for in the same way they persecuted the prophets who were before you.",
+    "orthodox": "Rejoice and exult, for your reward [is] great in heaven; for in the same way they persecuted the prophets before you.",
+    "evangelical": "Rejoice and be overjoyed, because your reward [is] great in heaven; for in the same way they persecuted the prophets before you.",
+    "classicist": "Rejoice and be overjoyed, because your reward in heaven is great; for in the same way they persecuted the prophets [who lived] before you.",
+    "literary": "Rejoice and be overjoyed, because your reward [is] great in heaven. For in the same way they persecuted the prophets before you."
+   },
+   "difference": "Most drafts render γάρ in οὕτως γὰρ ἐδίωξαν as an explicit 'for', but one leaves the connection unmarked. The other differences ('exult' or 'be overjoyed', 'who came before you' or 'before you') are only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Logical force of γάρ in οὕτως γὰρ ἐδίωξαν",
+     "choices": [
+      "Marked as grounds with 'for'",
+      "Left unmarked: 'That is how they persecuted...'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Sense of ἀγαλλιᾶσθε paired with χαίρετε",
+     "choices": [
+      "'exult': loud, outward rejoicing, in the register of joy before God",
+      "'be overjoyed': a strong inner feeling of joy"
+     ],
+     "raised_by": [
+      "jewish-context"
+     ],
+     "reasons": [
+      "jewish-context: The drafts split: 'exult' in jewish-context, catholic and orthodox, and 'be overjoyed' in historical-critical, evangelical, classicist and literary. The only point listed is about γάρ. Dodson glosses ἀγαλλιάω as 'exult, am full of joy'. In Jewish Greek the verb belongs to the vocabulary of rejoicing before God in worship (this is background knowledge; I did not check the LXX occurrences for this challenge). 'Exult' keeps that outward, worshipful sense. 'Be overjoyed' turns it into a private feeling. Profile assumption 9 asks that recurring scriptural expressions stay recognizable, and the difference between public rejoicing and inner feeling is one of meaning."
+     ]
+    },
+    {
+     "id": "p3",
+     "question": "Construction of τοὺς προφήτας τοὺς πρὸ ὑμῶν",
+     "choices": [
+      "The repeated article makes πρὸ ὑμῶν describe the prophets: 'the prophets who were before you'",
+      "Rendered loosely as 'persecuted the prophets before you', which an English hearer can take as saying when the persecution happened ('before [they persecuted] you')"
+     ],
+     "raised_by": [
+      "orthodox"
+     ],
+     "reasons": [
+      "orthodox: The listed point covers only γάρ. In the Greek, the article before πρὸ ὑμῶν ties the phrase to τοὺς προφήτας: it says who the prophets were, those who came before the disciples. It does not say when they were persecuted. Catholic and classicist make this explicit ('who were before you', '[who lived] before you'), and historical-critical has 'who came before you'. Jewish-context, orthodox, evangelical and literary have 'the prophets before you', and in English 'before you' can attach to the verb 'persecuted' as a time phrase. The two readings differ in meaning. On the first, the disciples are placed in the line of the prophets and share their lot, which is the sense the Church's reading of this verse keeps. On the second, the verse only says that persecution came earlier. My profile asks for English suited to hearing (assumption 9), so this should be decided explicitly. I would accept 'the prophets who were before you'."
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:13",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "“You are the salt of the earth. But if the salt loses its taste, how will it be made salty [again]? It is no longer good for anything except to be thrown out and trampled underfoot by people.",
+    "jewish-context": "\"You are the salt of the earth. But if the salt loses its taste, with what will it be salted? It is no longer good for anything except to be thrown out and trampled underfoot by people.",
+    "catholic": "“You are the salt of the earth. But if the salt loses its taste, how will it be made salty [again]? It is no longer good for anything except to be thrown out and trampled underfoot by people.",
+    "orthodox": "“You are the salt of the earth. But if the salt loses its taste, with what will it be salted? It is no longer good for anything, except to be thrown out and trampled underfoot by people.",
+    "evangelical": "\"You are the salt of the earth. But if the salt loses its taste, how will it be made salty [again]? It is no longer good for anything except to be thrown out and trampled underfoot by people.",
+    "classicist": "“You are the salt of the earth. But if the salt becomes tasteless, with what will it be salted? It is no longer good for anything except to be thrown out and trampled by people.",
+    "literary": "\"You are the salt of the earth. But if the salt loses its taste, with what will it be salted? It is no longer good for anything except to be thrown out and trampled underfoot by people."
+   },
+   "difference": "The drafts differ on the question ἐν τίνι ἁλισθήσεται: some ask by what means the salt will be salted, others ask how it will be made salty again. 'Loses its taste' versus 'becomes tasteless' and 'trampled' versus 'trampled underfoot' differ only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of ἐν τίνι ἁλισθήσεται",
+     "choices": [
+      "'With what will it be salted?' (by what means)",
+      "'How will it be made salty [again]?' (restored to saltiness)"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:14",
+   "label": "wording",
+   "renderings": {
+    "historical-critical": "You are the light of the world. A city that sits on top of a mountain cannot be hidden.",
+    "jewish-context": "You are the light of the world. A city set on a mountain cannot be hidden.",
+    "catholic": "You are the light of the world. A city set on top of a mountain cannot be hidden.",
+    "orthodox": "You are the light of the world. A city set on top of a mountain cannot be hidden.",
+    "evangelical": "\"You are the light of the world. A city set on a mountaintop cannot be hidden.",
+    "classicist": "“You are the light of the world. A city that sits on top of a mountain cannot be hidden.",
+    "literary": "You are the light of the world. A city set on top of a mountain cannot be hidden."
+   },
+   "difference": "The drafts differ only in phrasing ('sits on top of a mountain', 'set on a mountain', 'set on a mountaintop') and in quotation marks.",
+   "points": []
+  },
+  {
+   "ref": "5:15",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "Nor do [people] light a lamp and put it under the grain measure, but on the lampstand, and it shines for everyone in the house.",
+    "jewish-context": "Nor do [people] light a lamp and put it under a basket, but rather on the lampstand, and it shines on everyone in the house.",
+    "catholic": "Nor do [people] light a lamp and put it under a basket, but on a lampstand, and it shines for everyone in the house.",
+    "orthodox": "Nor do [people] light a lamp and put it under a basket, but on a lampstand, and it shines for everyone in the house.",
+    "evangelical": "Nor do [people] light a lamp and put it under a basket; instead [they put it] on the lampstand, and it shines for everyone in the house.",
+    "classicist": "Nor do [people] light a lamp and put it under the grain measure, but on the lampstand, and it shines for everyone in the house.",
+    "literary": "Nor does anyone light a lamp and put it under a bowl, but on the lampstand, and it shines for everyone in the house."
+   },
+   "difference": "The drafts differ on what τὸν μόδιον refers to ('grain measure', 'basket' or 'bowl') and on whether ἐπὶ τὴν λυχνίαν is 'the lampstand' or 'a lampstand'. 'People' versus 'anyone' and 'shines on' versus 'shines for' differ only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Referent of τὸν μόδιον",
+     "choices": [
+      "'the grain measure'",
+      "'a basket'",
+      "'a bowl'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Definiteness of τὴν λυχνίαν",
+     "choices": [
+      "'the lampstand'",
+      "'a lampstand'"
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "5:16",
+   "label": "meaning",
+   "renderings": {
+    "historical-critical": "In the same way, let your light shine before people, so that they may see your good deeds and praise your Father in heaven.",
+    "jewish-context": "In the same way, let your light shine before people, so that they may see your good deeds and glorify your Father in heaven.",
+    "catholic": "In the same way, let your light shine before people, so that they may see your good works and glorify your Father in heaven.",
+    "orthodox": "In the same way, let your light shine before people, so that they may see your good works and glorify your Father in heaven.",
+    "evangelical": "In the same way, let your light shine before people, so that they may see your good deeds and glorify your Father in heaven.",
+    "classicist": "In the same way, let your light shine before people, so that they may see your good deeds and praise your father in heaven.",
+    "literary": "In the same way, let your light shine before people, so that they may see your good deeds and glorify your Father in heaven."
+   },
+   "difference": "The drafts render δοξάσωσιν either as 'praise' or as 'glorify'. 'Deeds' versus 'works' and the capitalisation of 'Father' differ only in style.",
+   "points": [
+    {
+     "id": "p1",
+     "question": "Sense of δοξάσωσιν",
+     "choices": [
+      "'praise'",
+      "'glorify'"
+     ]
+    },
+    {
+     "id": "p2",
+     "question": "Rendering of τὰ καλὰ ἔργα",
+     "choices": [
+      "'good deeds' (visible acts of right conduct)",
+      "'good works' (a term that can carry later doctrinal meaning about works in relation to faith and grace)"
+     ],
+     "raised_by": [
+      "classicist",
+      "historical-critical",
+      "jewish-context"
+     ],
+     "reasons": [
+      "historical-critical: Here ἔργον means 'deed, action' (lexicon), and καλός describes conduct that is honorable and can be seen as such, which fits the setting of being seen by others (ἴδωσιν ... ἔμπροσθεν τῶν ἀνθρώπων). In English, 'good works' has picked up a technical meaning from later debates about faith and works. Profile 7 does not allow such a sense to be assumed unless first-century usage or Matthew shows it, and nothing in Matthew does. The difference changes what an English reader takes the phrase to mean, so it is a difference of meaning and not just wording. It is not recorded in the 5:16 points, which cover only δοξάσωσιν. I prefer 'deeds', fairly strongly. The drafts also differ on whether to capitalize 'father' in τὸν πατέρα ὑμῶν τὸν ἐν τοῖς οὐρανοῖς. Capitalizing turns it into a divine title, while the Greek has only the qualifying phrase 'in heaven'. That point may also be worth recording.",
+      "jewish-context: historical-critical, jewish-context, evangelical, classicist and literary have 'good deeds'; catholic and orthodox have 'good works'. The only point covers δοξάσωσιν. In context the ἔργα are deeds people can see, which lead them to glorify God (compare 6:1-18). That is the Jewish idea of good deeds done in obedience to God (the later rabbinic term is background knowledge, not checked). Profile assumption 3 rules out readings that depend on later church debates. 'Works' brings in the theological contrast between faith and works, which is not in Matthew's Greek here, so the two renderings do differ in what they convey.",
+      "classicist: This difference is missing from the points. Catholic and orthodox have 'good works'; the other five have 'good deeds'. καλός includes the idea of what is fine and seen to be so (Dodson), and the clause depends on people seeing these acts (ἴδωσιν). Matthew 26:10 uses ἔργον καλόν for a single fine act, the woman's anointing. 'Good works' brings in a technical term from later theology that a Koine reader would not hear in the phrase. Profile 3 requires that such inherited wording be justified from the Greek of the time, and here it cannot be."
+     ]
+    },
+    {
+     "id": "p3",
+     "question": "Capitalization of πατέρα in τὸν πατέρα ὑμῶν τὸν ἐν τοῖς οὐρανοῖς",
+     "choices": [
+      "'your father in heaven': the ordinary noun, with 'in heaven' identifying who is meant",
+      "'your Father in heaven': capitalized, which makes the word a divine title"
+     ],
+     "raised_by": [
+      "classicist",
+      "literary"
+     ],
+     "reasons": [
+      "classicist: The style guide says to flag any capitalization that carries an interpretation. Six drafts have 'Father' and the classicist has 'father', but no point records this. The Greek uses the common noun πατήρ, and the attributive phrase τὸν ἐν τοῖς οὐρανοῖς is what tells the reader who is meant. The Greek has no way of marking a title. Capitalizing turns a description into a title, and that convention comes from later reception (profile 3, 7).",
+      "literary: This phrase is the first time the sermon names God as 'your Father in heaven'. The designation keeps returning: 5:45, 5:48, 6:1, 6:9 and others (see the concordance for πατήρ). My profile says recurring key expressions should stay traceable so the reader can follow the theme (assumption 7). The classicist's lowercase 'father' changes how an English reader takes the phrase, but the only listed point is δοξάσωσιν."
+     ]
+    }
+   ]
+  }
+ ]
+}

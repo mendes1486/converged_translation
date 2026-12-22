@@ -51,7 +51,9 @@ def ask_reviewer(passage, verses, pilot, ask):
 
     data = ask(folder, store.prompt("review", refs=", ".join(refs)), "review.json",
                label=f"review {passage['id']}", log_path=finalize.log_path(pilot),
-               validate=validate)
+               validate=validate,
+               prefix=workspace.prefix(folder, [f"aids/{passage['id']}.md", "records.json",
+                                                "decisions.json"]))
     by_ref = {v["ref"]: v for v in verses}
     return {a["ref"]: {"ref": a["ref"], "result": a["result"], "concern": a.get("concern", ""),
                        "new_argument": a["result"] == "flag" and a["new_argument"],

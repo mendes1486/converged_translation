@@ -68,7 +68,7 @@ class CompareTests(Project):
                               "17:22": ["They met."] * 6 + ["They gathered."]})
         self.calls = []
 
-    def moderator(self, folder, task, out_name, *, label, log_path=None, validate=None):
+    def moderator(self, folder, task, out_name, *, label, log_path=None, validate=None, prefix=""):
         ask = json.loads((folder / "passage" / "ask.json").read_text(encoding="utf-8"))
         self.calls.append([v["ref"] for v in ask["verses"]])
         data = {"entries": [{"ref": "17:22", "label": "meaning", "difference": "The verb sense.",

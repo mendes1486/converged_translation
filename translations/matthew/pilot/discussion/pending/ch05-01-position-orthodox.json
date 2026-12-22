@@ -1,0 +1,187 @@
+{
+ "key": "3a683ac6c8fc185add030e2e1cdeb3ad9fb07eab725354e1ac9f900d7554e366",
+ "answer": {
+  "positions": [
+   {
+    "ref": "5:2",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. I answer jewish-context's round-2 rebuttal. He is right that Matthew's lexical ἤρξατο does not make an ingressive imperfect impossible. But that only shows 'began' is possible. It does not show the Greek marks it. The sequence ἀνέβη ... καθίσαντος ... ἀνοίξας ... ἐδίδασκεν also comes at 13:54 (ἐλθὼν ... ἐδίδασκεν αὐτούς), and there the scene is opened by the setting, not by an onset in the verb. 'Taught them, saying' keeps the verb 'teach' in line with 7:29 (ἦν γὰρ διδάσκων). It leaves the aspect as open as the Greek does, while 'began to' settles it. The opening counterpart of ἐτέλεσεν τοὺς λόγους (7:28) is the solemn ἀνοίξας τὸ στόμα, which every rendering keeps. Record the ingressive reading in a note.",
+    "evidence": "Mt 5:2 ἀνοίξας τὸ στόμα αὐτοῦ ἐδίδασκεν αὐτοὺς λέγων; 13:54 ἐλθὼν ... ἐδίδασκεν αὐτούς; 4:17, 11:7, 11:20, 16:21 ἤρξατο + inf.; 7:28-29.",
+    "assumption": "6 (do not resolve more than the Greek does; record the other reading); 9 (plain English suited to hearing).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:3",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands, and no new argument has been raised. μακάριοι + ὅτι is the LXX macarism form (Ps 1:1; 31:1-2; 40:2). Its grounds here are God's gifts, mostly in divine passives (5:4, 6, 7, 9). I grant the minority's point that μακάριος is distinct from the εὐλογ- family. A note should mark that distinction, but it does not make 'fortunate' right. In current English 'fortunate' suggests luck, and a gift of the kingdom is not luck. The verdict of the minority's own cited uses (Ac 26:2; Gen 30:13) comes from context, not from the adjective. 'Blessed' is also the word under which the Church sings these lines in the Liturgy (unverified background). The Greek allows it, so I follow the received reading.",
+    "evidence": "LXX Ps 1:1, 31:1-2, 40:2 (μακάριος + subject); Mt 5:4, 6, 7, 9 divine passives; aids/ch05-01.md lexicon entry μακάριος.",
+    "assumption": "5 (the LXX is the first resource for scriptural forms); 7 (keep the depth of theological vocabulary); 3 and 9 (liturgical reception and a refrain heard in worship).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:3",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Both sides agree that the fronted αὐτῶν is emphatic. 'For theirs is the kingdom of heaven' keeps the possessor at the head, as in the Greek. It also repeats in exactly the same form at 5:10, so the inclusio is heard. Predicate fronting is current English, not archaism. The end-focus argument would move the stress to 'theirs' only by putting the Greek order last. 'For' renders the causal ὅτι naturally and sounds right when read aloud. 5:4-9 can still use 'for' with no loss.",
+    "evidence": "Mt 5:3, 5:10 ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν (genitive before verb and subject); 5:4-9 ὅτι αὐτοί ... (pronoun fronted in each ground clause).",
+    "assumption": "9 (keep repeated expressions and rhythms that carry over into prayer); 6.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:4",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "As at 5:3, I keep one rendering across the series. Here the ground is the divine passive παρακληθήσονται: God comforts them. What 'fortunate' suggests in English (luck) contradicts a consolation that God gives. No new argument has been raised against this.",
+    "evidence": "Mt 5:4 ὅτι αὐτοὶ παρακληθήσονται; LXX Isa 61:2 παρακαλέσαι πάντας τοὺς πενθοῦντας (the echo in the background; unverified for this round).",
+    "assumption": "5, 7 (keep theological vocabulary in its scriptural register).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:5",
+    "point": "p2",
+    "choice": "c3",
+    "argument": "My argument stands. I answer the 'gentle' majority. (1) The objection that 'meek' suggests timidity does not fit 21:5. That verse quotes Zech 9:9, where the king is πραΰς precisely because he comes without force, riding on a donkey. 'Meek' names that paradox, while 'gentle' only describes his manner. (2) At 11:29 πραΰς καὶ ταπεινὸς τῇ καρδίᾳ keeps the two qualities apart. 'Meek and humble' keeps them apart as well as 'gentle and humble' does, so no Greek distinction is lost. (3) The line reproduces LXX Ps 36:11 (οἱ δὲ πρᾳεῖς κληρονομήσουσιν). There the same promise is given in 36:9 to οἱ ὑπομένοντες τὸν κύριον: the πρᾳεῖς are those who wait on the Lord and do not fret against evildoers. That is a disposition before God, not only mildness toward others. 'Meek' holds both senses, while 'gentle' narrows the word to manners. It is also the Church's word in the Beatitudes, and the Greek allows it. I accept the same English at 5:5, 11:29 and 21:5.",
+    "evidence": "LXX Ps 36:9 οἱ δὲ ὑπομένοντες τὸν κύριον αὐτοὶ κληρονομήσουσιν τὴν γῆν; 36:11 οἱ δέ πρᾳεῖς κληρονομήσουσιν (reference/lxx/Psalmi.txt); Mt 11:29; 21:5 (Zech 9:9).",
+    "assumption": "5 (LXX wording first for the allusion); 7 (do not reduce theological vocabulary to a psychological trait); 6, 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:5",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. κληρονομήσουσιν τὴν γῆν reproduces Ps 36. The Psalm's promise stays audible through 'inherit', and the note should name Ps 36 and the sense 'land'. But within this speech γῆ is the whole earth (5:13 with κόσμος at 5:14; 5:18; 5:35; 6:10). The beatitude stands among the gifts of the age to come (the kingdom, the vision of God). 'The earth' contains the land and carries the fuller sense in which the Church has received the promise. 'The land' would narrow what the Gospel's own context opens.",
+    "evidence": "Mt 5:13, 5:18, 5:35, 6:10 (γῆ = earth); LXX Ps 36:9, 11, 22, 29.",
+    "assumption": "2 (context of the whole Gospel and Scripture as the Church reads it); 1 (the literal sense opens onto its fulfilment in Christ); 6 (record the other sense).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:6",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Matthew's seven uses (3:15, 5:6, 5:10, 5:20, 6:1, 6:33, 21:32) need one English word, and 'justice' cannot stand at 3:15 or 6:1. 'Righteousness' covers both right conduct before God and God's vindicating gift (6:33; LXX Ps 16:15 joins δικαιοσύνη and χορτασθήσομαι). 'Justice' would reduce it to a legal or social category.",
+    "evidence": "Mt 3:15; 5:20; 6:1; 6:33; LXX Ps 16:15.",
+    "assumption": "7 (do not reduce theological vocabulary to legal or social terms); 2, 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:8",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands, with the same series argument as at 5:3. The promise τὸν θεὸν ὄψονται echoes LXX Ps 23:3-4, the one with clean hands and a pure heart who ascends to God's presence. The vision of God is the summit of communion with him. 'Fortunate' cannot carry that.",
+    "evidence": "Mt 5:8 οἱ καθαροὶ τῇ καρδίᾳ ... τὸν θεὸν ὄψονται; LXX Ps 23:3-4 καθαρὸς τῇ καρδίᾳ.",
+    "assumption": "1 (the literal sense opens onto communion with God); 5, 7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:9",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Matthew writes υἱοί, although he uses τέκνα elsewhere (3:9; 7:11). υἱοί ties 5:9 to 5:45 (υἱοὶ τοῦ πατρὸς ὑμῶν) and to the Son (3:17). Being named sons (divine passive κληθήσονται) is sharing by grace in the sonship of the Son, and 'children' would erase that link. A note should say that women are included.",
+    "evidence": "Mt 5:9, 5:45, 3:17, 2:15; contrast τέκνα 3:9, 7:11.",
+    "assumption": "7 (theological vocabulary keeps its depth: adoption in the Son); 9 (keep repeated expressions traceable).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:10",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "This must be the same as 5:6. It is righteous conduct (5:20; 6:1) that provokes the persecution. 'Justice' would suggest a political cause and break the thread of the theme. The argument stands.",
+    "evidence": "Mt 5:6, 5:10, 5:20, 6:1.",
+    "assumption": "7, 9, 2.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:10",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. With the perfect passive, the persecutors' reason is in view, and 'for the sake of' includes that cause. 'Because of' shuts out the allegiance that every other ἕνεκεν in Matthew carries (10:18, 10:39, 16:25, 19:29). The minority says 10:18 needs εἰς μαρτύριον for purpose. That separate phrase states the result. Being led ἕνεκεν ἐμοῦ already marks whose cause it is, and there too the verb is passive (ἀχθήσεσθε). The English with the wider range is the one that does not resolve more than the Greek does. It also keeps 5:10 parallel with 5:11. That the Church reads these lines of its martyrs is reception (unverified background) and is not my ground.",
+    "evidence": "Mt 10:18 ἐπὶ ἡγεμόνας δὲ καὶ βασιλεῖς ἀχθήσεσθε ἕνεκεν ἐμοῦ; 10:39; 16:25; 19:29; Dodson ἕνεκεν 'for the sake of, on account of'.",
+    "assumption": "6 (keep the range of the Greek where English can); 2 (usage across the Gospel); 9 (parallel wording).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. The key word must not change when the line switches to the second person, because the change of person is what makes the line work. 'Blessed are you' joins the hearers to the blessing of 5:10, and the ground is the reward in heaven (5:12).",
+    "evidence": "Mt 5:10-12; cf. 16:17 μακάριος εἶ.",
+    "assumption": "9 (keep the refrain); 7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p2",
+    "choice": "c2",
+    "argument": "My argument stands, parallel to 5:10. ἐμοῦ takes the place of δικαιοσύνης. In Matthew, ἕνεκεν ἐμοῦ marks allegiance to Jesus (10:18, 10:39, 16:25). 'For my sake' includes the cause (the hostility aroused by the tie to the teacher) and does not exclude the allegiance.",
+    "evidence": "Mt 5:10-11; 10:18; 10:39; 16:25.",
+    "assumption": "6 (do not narrow); 2; 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. The Greek names no subject, and the same unnamed plural with the same verb continues into 5:12 (διώξωσιν / ἐδίωξαν). English indefinite 'they' is natural. I take jewish-context's concern seriously. A note should say that the persecutors are unspecified and that οὕτως compares manner, not identity. A note does this without supplying a subject the Greek leaves out.",
+    "evidence": "Mt 5:11 ὀνειδίσωσιν ... διώξωσιν ... εἴπωσιν; 5:12 οὕτως γὰρ ἐδίωξαν.",
+    "assumption": "6 (do not resolve more than the Greek does); 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:12",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. χαίρετε καὶ ἀγαλλιᾶσθε is the LXX summons to rejoice before God (Ps 31:11, addressed to the δίκαιοι; Isa 12:6). Here the ground is the reward 'in the heavens'. 'Exult' keeps two parallel finite verbs and the register of joy before God. 'Be overjoyed' turns it into a feeling.",
+    "evidence": "LXX Ps 31:11; Isa 12:6; Rev 19:7 χαίρωμεν καὶ ἀγαλλιῶμεν; Dodson ἀγαλλιάω 'exult'.",
+    "assumption": "5 (LXX usage); 7 (not reduced to a psychological state); 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:15",
+    "point": "p1",
+    "choice": "c1",
+    "argument": "All seven agree. μόδιος is a specific household dry measure, and 'grain measure' is understandable. Put the size in a note.",
+    "evidence": "Dodson μόδιος; style step 1.",
+    "assumption": "9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:15",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "All seven agree. The article in ἐπὶ τὴν λυχνίαν is parallel to τὸν μόδιον and ἐν τῇ οἰκίᾳ, and English 'the' renders it naturally.",
+    "evidence": "Mt 5:15.",
+    "assumption": "6, 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. δοξάζω belongs to the δόξα family (Dodson 'glorify, honor'). 'Praise' is needed for αἰνέω / ἐπαινέω. 'Glorify' keeps the contrast with 6:2 (ὅπως δοξασθῶσιν ὑπὸ τῶν ἀνθρώπων) as glory given to God against glory sought from people. That 'glorify' is a church word is no objection, because it is current English and it keeps the doxological vocabulary of worship.",
+    "evidence": "Mt 5:16; 6:2; 9:8; 15:31; LXX Isa 60:21.",
+    "assumption": "7 (keep worship vocabulary and word families); 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. In context the ἔργα are acts seen by others (ἴδωσιν ... ἔμπροσθεν τῶν ἀνθρώπων), as at 26:10 and in 6:1-18. 'Good works' tends to bring in the later Western faith-versus-works controversy. I grant catholic's point that the word is Church vocabulary. But 'deeds' renders ἔργα faithfully and stays traceable at 11:2, 11:19 and 23:3.",
+    "evidence": "Mt 5:16; 26:10 ἔργον καλόν; 6:1-18; 23:3.",
+    "assumption": "7 (do not import the categories of later Western controversies).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. τὸν ἐν τοῖς οὐρανοῖς with plural ὑμῶν fixes the single referent, God. Because English 'your' hides the number, lowercase can be heard as a human parent. The capital marks the identification, as 'God' does for θεός. It also keeps the formula that leads to the prayer of 6:9 (Πάτερ ἡμῶν ὁ ἐν τοῖς οὐρανοῖς) recognizable. Flag the capital in a note, as the style guide requires.",
+    "evidence": "Mt 5:16, 5:45, 5:48, 6:1, 6:9, 7:11, 7:21; references/style.md (flag interpretive capitals).",
+    "assumption": "2 (liturgical continuity with the Lord's Prayer); 6, 9.",
+    "change_reason": ""
+   }
+  ]
+ }
+}

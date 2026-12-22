@@ -53,6 +53,13 @@ def _unglossed(trace):
     return [{k: v for k, v in token.items() if k != "gloss"} for token in trace]
 
 
+def _spaces(value):
+    """Models rewrite the apparatus's non-breaking spaces as plain ones; that is not an edit."""
+    if isinstance(value, str):
+        return value.replace("\u00a0", " ")
+    return [_spaces(item) for item in value] if isinstance(value, list) else value
+
+
 def _altered(sheet, original):
     """Problems for fields that come from the source files and must not change."""
     found = [f"`{f}` was altered" for f in ("passage", "profile")
@@ -62,7 +69,7 @@ def _altered(sheet, original):
         return found + ["`ref`: verses were added, removed, reordered or renamed"]
     for verse, source in zip(verses, original["verses"]):
         found += [f"{source['ref']}: `{f}` was altered" for f in PROTECTED_VERSE
-                  if verse.get(f) != source[f]]
+                  if _spaces(verse.get(f)) != _spaces(source[f])]
         if _unglossed(verse["trace"]) != _unglossed(source["trace"]):
             found.append(f"{source['ref']}: `trace` was altered (only `gloss` may change)")
     return found
@@ -120,47 +127,128 @@ def record_start(pilot):
     return []
 
 
+FILL_FIELDS = ("literal", "rendering", "supplied", "ambiguities", "variants", "notes", "aids",
+               "self_check")
+
+
+def fill_path(agent, passage, pilot=False):
+    """What the translator writes: only the fields it fills."""
+    sheet = workspace_path(agent, passage, pilot)
+    return sheet.with_name(f"{passage['id']}.fill.json")
+
+
+def merge_fill(original_text, fill):
+    """(sheet, problems): the fill file merged into the empty worksheet. The translator cannot
+    touch source fields, because it never writes them."""
+    sheet = json.loads(original_text)
+    if not isinstance(fill, dict) or not isinstance(fill.get("verses"), list):
+        return None, ["the fill file needs a `verses` list"]
+    found, by_ref = [], {}
+    for item in fill["verses"]:
+        if isinstance(item, dict) and isinstance(item.get("ref"), str):
+            by_ref[item["ref"]] = item
+    refs = [v["ref"] for v in sheet["verses"]]
+    found += [f"{ref}: not a verse of this passage" for ref in by_ref if ref not in refs]
+    for verse in sheet["verses"]:
+        item = by_ref.get(verse["ref"])
+        if item is None:
+            found.append(f"{verse['ref']}: the verse is missing from the fill file")
+            continue
+        glosses = item.get("glosses")
+        words = len(verse["trace"])
+        if (not isinstance(glosses, list) or len(glosses) != words
+                or not all(isinstance(g, str) for g in glosses)):
+            found.append(f"{verse['ref']}: `glosses` must be a list of {words} strings, one per "
+                         "word of the trace, in the trace's order")
+        else:
+            for token, gloss in zip(verse["trace"], glosses):
+                token["gloss"] = gloss
+        for key in FILL_FIELDS:
+            if key in item:
+                verse[key] = item[key]
+    return sheet, found
+
+
+def _accept(passage, agent, pilot, original, root):
+    """Merge and check the fill file. On success the merged worksheet replaces the empty one
+    and the term-list additions are appended. Returns the problems, [] when it passes."""
+    try:
+        fill = store.read_json(fill_path(agent, passage, pilot))
+    except (ValueError, OSError) as error:
+        return [f"the fill file is not valid JSON: {error}"]
+    if fill is None:
+        return ["the fill file was not written"]
+    sheet, found = merge_fill(original, fill)
+    if found:
+        return found
+    found = problems(sheet, json.loads(original))
+    if found:
+        return found
+    store.write_json(workspace_path(agent, passage, pilot), sheet)
+    addition = fill.get("term_list")
+    if isinstance(addition, str) and addition.strip():
+        term_list = root / "term-list.md"
+        old = term_list.read_text(encoding="utf-8-sig") if term_list.exists() else TERM_LIST
+        workspace.put(root, "term-list.md",
+                      f"{old.rstrip()}\n\n## {passage['id']}\n\n{addition.strip()}\n")
+    return []
+
+
+def _prefix(root, passage, original):
+    """Shared files first (the same for all seven translators), then this translator's own."""
+    pid = passage["id"]
+    empty = json.loads(original)
+    empty.pop("profile", None)  # the one field that differs between translators
+    references = sorted(p.name for p in (root / "references").glob("*.md"))
+    return workspace.prefix(root, [
+        "SKILL.md", *[f"references/{name}" for name in references], f"aids/{pid}.md",
+        (f"passages/{pid}.json (the empty worksheet, as you will see it)",
+         json.dumps(empty, ensure_ascii=False, separators=(",", ":"))),
+        "profile.md", "term-list.md"])
+
+
 def _draft_passage(agent, passage, pilot, root, aids, run):
     """Draft one passage. Return [] when it passes, else the remaining problems."""
     pid = passage["id"]
     if draft_path(agent, passage, pilot).exists():
         return []
     original = pristine(passage, agent)
-    sheet = workspace_path(agent, passage, pilot)
+    sheet, fill = workspace_path(agent, passage, pilot), fill_path(agent, passage, pilot)
     relative = f"passages/{pid}.json"
-    found = []
     if sheet.exists():
         try:
             store.read_json(sheet)
         except ValueError:
             sheet.unlink()  # an interrupted write; start this passage again
     if sheet.exists() and sheet.read_text(encoding="utf-8-sig") != original:
-        found = file_problems(sheet, original)
+        if not file_problems(sheet, original):
+            return []  # merged and checked in an earlier run
+    workspace.put(root, relative, original)
+    workspace.put(root, f"aids/{pid}.md", aids(passage))
+    found = []
+    if fill.exists():  # a run that stopped before the check
+        found = _accept(passage, agent, pilot, original, root)
         if not found:
             return []
-    else:
-        workspace.put(root, relative, original)
-    workspace.put(root, f"aids/{pid}.md", aids(passage))
     task = store.prompt("draft", passage_id=pid, spec=store.passage_spec(passage))
     log = store.data_root(pilot) / "runs.jsonl"
     for _ in range(1 + RETURNS):
         note = ""
         if found:
-            workspace.put(root, f"passages/{pid}.original.json", original)
-            note = (f"\n\nThe draft in `{relative}` was rejected. Fix these problems in that file. "
-                    f"`passages/{pid}.original.json` is the empty worksheet: restore any altered "
-                    "source field from it.\n- " + "\n- ".join(found[:60]))
-        before = sheet.read_bytes()
+            note = (f"\n\nThe fill file `passages/{pid}.fill.json` was rejected. Fix these "
+                    "problems in that file (it is still there; rewrite it whole).\n- "
+                    + "\n- ".join(found[:60]))
+        before = fill.read_bytes() if fill.exists() else None
         try:
-            run(root, task + note, label=f"draft {agent} {pid}", log_path=log)
+            run(root, task + note, label=f"draft {agent} {pid}", log_path=log,
+                prefix=_prefix(root, passage, original))
         except BaseException:
-            sheet.write_bytes(before)  # a failed turn never counts as output
+            if before is None:  # a failed turn never counts as output
+                fill.unlink(missing_ok=True)
+            else:
+                fill.write_bytes(before)
             raise
-        if not sheet.exists():
-            workspace.put(root, relative, original)
-            found = ["the worksheet was deleted; it has been created again, empty"]
-            continue
-        found = file_problems(sheet, original)
+        found = _accept(passage, agent, pilot, original, root)
         if not found:
             return []
     return found
@@ -181,6 +269,8 @@ def _draft_agent(agent, passages, pilot, aids, run):
                 return (f"{agent} stopped at {pid} after {RETURNS} returns:\n  - "
                         + "\n  - ".join(found[:20]))
             print(f"{agent} {pid}: passes", flush=True)
+    except runner.UsageLimitReached:
+        raise  # the whole command stops, not just this agent
     except Exception as error:  # one agent's failure must not stop the other six
         return f"{agent} stopped at {pid}: {error}"
     return None
@@ -226,9 +316,22 @@ def main(argv=None, run=None):
                 cache[passage["id"]] = lexicon.passage_aids(store.passage_refs(passage))
             return cache[passage["id"]]
 
-    with ThreadPoolExecutor(max_workers=len(config.AGENTS)) as pool:
+    stopped = threading.Event()
+
+    def guarded(*a, **k):
+        """After one turn hits the usage limit, no other turn starts."""
+        if stopped.is_set():
+            raise runner.UsageLimitReached("another turn hit the usage limit")
+        try:
+            return run(*a, **k)
+        except runner.UsageLimitReached:
+            stopped.set()
+            raise
+
+    with ThreadPoolExecutor(max_workers=config.MAX_PARALLEL) as pool:
         results = list(pool.map(
-            lambda agent: _draft_agent(agent, passages, args.pilot, aids, run), config.AGENTS))
+            lambda agent: _draft_agent(agent, passages, args.pilot, aids, guarded),
+            config.AGENTS))
     failures = [r for r in results if r]
     for failure in failures:
         print(failure)

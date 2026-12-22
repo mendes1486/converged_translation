@@ -56,3 +56,25 @@ def prepare(stage, name, role, pilot=False):
         if source.is_dir() and not (root / destination).is_dir():
             shutil.copytree(source, root / destination)
     return root
+
+
+HEADER = ("The main files of your folder follow, so you need not open them. Use Read, Grep or "
+          "Glob only for something not shown here, such as a lookup in `source/` or `reference/`.\n\n")
+
+
+def prefix(root, items):
+    """Text to send ahead of a task. `items` are paths in the folder or (name, text) pairs.
+
+    Put what several turns share first and what belongs to one role last: turns that begin with
+    the same text can share the prompt cache. A path that is not there is skipped."""
+    parts = [HEADER]
+    for item in items:
+        if isinstance(item, tuple):
+            name, text = item
+        else:
+            path = Path(root) / item
+            if not path.is_file():
+                continue
+            name, text = item, path.read_text(encoding="utf-8-sig")
+        parts.append(f'<file path="{name}">\n{text.rstrip()}\n</file>\n\n')
+    return "".join(parts)

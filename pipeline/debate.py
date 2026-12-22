@@ -101,6 +101,7 @@ class Turns:
         self.passage, self.drafts, self.pilot = passage, drafts, pilot
         self.ask = ask or runner.ask_json
         self.used = []
+        self.stop = threading.Event()  # set by the first turn that hits the usage limit
 
     def _one(self, step, name, task, asked, record, validate):
         path = root(self.pilot) / "pending" / f"{self.passage['id']}-{step}-{name}.json"
@@ -108,14 +109,26 @@ class Turns:
                                         ensure_ascii=False).encode()).hexdigest()
         cache = store.read_json(path, {})
         if cache.get("key") != key:
+            if self.stop.is_set():
+                raise runner.UsageLimitReached("another turn hit the usage limit")
             role = MODERATOR if name == MODERATOR else "translator"
             folder = workspace.prepare("discuss", name, role, self.pilot)
             compare.passage_files(folder, self.drafts, asked, record)
             workspace.put_aids(folder, [self.passage])
-            data = self.ask(folder, task, "answer.json",
-                            label=f"discuss {self.passage['id']} {step} {name}",
-                            log_path=store.data_root(self.pilot) / "runs.jsonl",
-                            validate=validate)
+            pid = self.passage["id"]
+            # The drafts, aids and record are the same for every turn of a step; the step's
+            # question follows; the translator's own profile comes last.
+            prefix = workspace.prefix(folder, [
+                *[f"passage/drafts/{agent}.json" for agent in config.AGENTS],
+                f"aids/{pid}.md", "passage/record.json", "passage/ask.json", "profile.md"])
+            try:
+                data = self.ask(folder, task, "answer.json",
+                                label=f"discuss {pid} {step} {name}",
+                                log_path=store.data_root(self.pilot) / "runs.jsonl",
+                                validate=validate, prefix=prefix)
+            except runner.UsageLimitReached:
+                self.stop.set()
+                raise
             cache = {"key": key, "answer": data}
             store.write_json(path, cache)
         return path, cache["answer"]
@@ -124,7 +137,7 @@ class Turns:
         """{name: answer}, one turn per name in parallel. Raises TurnFailed after all finish."""
         # Create the shared directory before the threads start.
         (root(self.pilot) / "pending").mkdir(parents=True, exist_ok=True)
-        with ThreadPoolExecutor(len(names)) as pool:
+        with ThreadPoolExecutor(min(len(names), config.MAX_PARALLEL)) as pool:
             futures = {n: pool.submit(self._one, step, n, task, asked, record, validator_for(n))
                        for n in names}
         answers = {}

@@ -21,7 +21,7 @@ class Fake:
         self.challenges = {}                  # agent -> list
         self.reason = "The Greek verb."
 
-    def __call__(self, folder, task, out_name, *, label, log_path=None, validate=None):
+    def __call__(self, folder, task, out_name, *, label, log_path=None, validate=None, prefix=""):
         _, _, step, name = label.split()
 
         def read(file):

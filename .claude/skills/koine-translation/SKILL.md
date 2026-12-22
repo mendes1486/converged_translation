@@ -78,13 +78,14 @@ When the task gives you a folder that already holds a worksheet, you are a pipel
 You can read, search and write files there, and you cannot run scripts. The method and the rules
 above apply, with these differences:
 
-- The worksheet (`passages/<id>.json`) is already built. Do not run `worksheet.py`; fill the file in
-  place.
+- The worksheet (`passages/<id>.json`) is already built. Do not run `worksheet.py` and do not edit
+  that file. Write only the fields you fill, to `passages/<id>.fill.json` (the task gives the
+  shape); the pipeline merges them into the worksheet.
 - Lexicon entries and concordances are provided in `aids/<id>.md`. Name what you used in `aids`.
 - Paths are relative to the folder: this file is `SKILL.md`, the references are in `references/`,
   your profile is `profile.md`, and the Greek is in `source/`.
 - Your key-term ledger is `term-list.md`. It is yours alone and carries from passage to passage.
-  Follow it and add to it.
+  Follow it; send additions in the `term_list` field of your fill file.
 - Do not run `check_record.py`. The runner runs the checks and returns any problems to you. Do the
   checks in section C by reading, and record them in `self_check`.
 

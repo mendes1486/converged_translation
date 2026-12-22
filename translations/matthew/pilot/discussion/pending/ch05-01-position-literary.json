@@ -1,0 +1,187 @@
+{
+ "key": "3a683ac6c8fc185add030e2e1cdeb3ad9fb07eab725354e1ac9f900d7554e366",
+ "answer": {
+  "positions": [
+   {
+    "ref": "5:2",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. Jewish-context says that after the single act ἀνοίξας the imperfect marks where the teaching starts. But the onset is already marked by ἀνοίξας τὸ στόμα αὐτοῦ. That phrase is the narrator's opening gesture, and it is what ἐτέλεσεν answers at 7:28. If 'began' is added on top, the start is marked twice, and the Greek does that nowhere. When Matthew wants 'began' he writes ἤρξατο + infinitive (4:17, 11:7, 11:20, 16:21). The same ἐδίδασκεν αὐτούς at 13:54 has no inceptive sense. 'Taught them' also matches the ongoing activity at the close (7:29 ἦν γὰρ διδάσκων αὐτούς), so the frame is 'teach ... teaching'. I agree that a note can record the ingressive option.",
+    "evidence": "Mt 5:2 ἀνοίξας τὸ στόμα αὐτοῦ ἐδίδασκεν αὐτοὺς λέγων; 7:28-29; 4:17; 11:7; 11:20; 16:21; 13:54.",
+    "assumption": "9 (framing is meaning; do not mark the onset twice); 6 (do not settle in English what the Greek leaves unmarked).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:3",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. μακάριοι opens the speech with the scriptural macarism form (LXX Ps 1:1 Μακάριος ἀνήρ; Ps 31:1-2; 40:2). The implied reader is meant to hear that as heightened, borrowed speech, and 'Blessed' keeps that register while 'Fortunate' makes it everyday talk. The historical-critical and classicist translators point to Ac 26:2 and Gen 30:13. Neither has the formula shape used here: adjective first, then an articular subject, then a ὅτι clause, repeated as a series. The register comes from the form, and the form is the Psalter's. I agree that a note should keep μακάριος apart from the εὐλογ- family (25:34). The εὐλογ- family does not occur in this speech, so 'blessed' causes no clash here.",
+    "evidence": "Mt 5:3-11 (nine μακάριοι); LXX Ps 1:1; 31:1-2; 40:2 (vs 40:14 εὐλογητός); Mt 11:6; 13:16; 16:17; 24:46; 25:34 εὐλογημένοι.",
+    "assumption": "5 (a scriptural form is perceptible as heightened speech); 9 (register and repetition are meaning); 7 (one traceable word).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:3",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Historical-critical says that no draft fronts the emphatic αὐτοί of 5:4-9 ('it is they who'), so emphasis should not be forced here either. The comparison supports fronting. In 'for they will be comforted' the English subject pronoun already stands first in its clause, as αὐτοί does in the Greek. Nothing has to be forced, because step 1 (keep the structure) works. In 5:3 the Greek fronts a genitive predicate, and 'for theirs is' is the English that also keeps the possessor first. So every reason clause in 5:3-10 opens with the people, as the Greek does. 'Because the kingdom of heaven is theirs' is the only version that moves them to the end. 5:10 must repeat 5:3 exactly.",
+    "evidence": "5:3 ὅτι αὐτῶν ἐστιν; 5:4-9 ὅτι αὐτοί ...; 5:10 ὅτι αὐτῶν ἐστιν (= 5:3); style.md step 1.",
+    "assumption": "9 (word order and repetition are meaning).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:4",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument at 5:3 p1 applies: one formula gets one rendering in all nine lines. Historical-critical says the Isa 61:2 echo lies in παρακληθήσονται and not in the adjective. That is right, but my case does not rest on this echo. It rests on the macarism form, which is the same in every line.",
+    "evidence": "5:4 μακάριοι οἱ πενθοῦντες, ὅτι αὐτοὶ παρακληθήσονται.",
+    "assumption": "9; 5; 7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:5",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands, and I answer jewish-context on 'humble'. Even if πραΰς and ταπεινός belong to one word-field (Zeph 3:12 πρᾳὺν καὶ ταπεινόν), Matthew sets them side by side as two words at 11:29 (πραΰς εἰμι καὶ ταπεινὸς τῇ καρδίᾳ). Matthew also has a ταπειν- family of his own that the reader follows: 18:4 ταπεινώσει ἑαυτόν and 23:12 ὅστις ταπεινώσει ἑαυτὸν ὑψωθήσεται. 'Humble' is the English that keeps that family traceable. If 'humble' is spent on πραεῖς, 11:29 says the same thing twice and the link to 18:4 / 23:12 is lost. 'Gentle' keeps πραΰς distinct and fits the king of 21:5. 'Meek' now suggests timidity, which does not fit that king.",
+    "evidence": "Mt 5:5; 11:29; 18:4; 21:5; 23:12 (checked in reference/nt/text/Mt.txt); Dodson πραΰς 'mild, gentle'.",
+    "assumption": "7 (keep recurring word families traceable and distinct); 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:5",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "I keep 'the earth', and I add evidence from the whole Gospel to answer the classicist ('an inheritance is property; inherit the earth turns a concrete legal phrase cosmic') and jewish-context ('the collocation outranks free uses of γῆ'). Matthew uses κληρονομέω twice more, and both objects are eschatological, not territorial: 19:29 ζωὴν αἰώνιον κληρονομήσει and 25:34 κληρονομήσατε τὴν ἡτοιμασμένην ὑμῖν βασιλείαν ἀπὸ καταβολῆς κόσμου. So within this narrative the verb itself, not only γῆ, points beyond allotted territory, and 5:5 stands between the two 'kingdom of heaven' clauses (5:3, 5:10). The Psalm echo is real and stays audible through 'inherit' and the emphatic αὐτοί (Ps 36:9 αὐτοὶ κληρονομήσουσιν τὴν γῆν). A note should name Ps 36 and the sense 'land'. On the English: 'earth' in 'salt of the earth' (5:13) already means the world people live in, not the globe, so the word is not limited to a planetary sense.",
+    "evidence": "Mt 5:5; 19:29; 25:34 (checked, reference/nt/text/Mt.txt); 5:3, 5:10; 5:13, 5:18, 5:35, 6:10; LXX Ps 36:9, 22, 29 (reference/lxx/Psalmi.txt; in this file 36:11 reads οἱ δέ πρᾳεῖς κληρονομήσουσιν without γῆν).",
+    "assumption": "2 (the Gospel as a whole is the primary context); 7 (keep γῆ traceable); 5 (echo kept audible, setting named in a note).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:6",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. δικαιοσύνη is a theme word across seven places (3:15, 5:6, 5:10, 5:20, 6:1, 6:33, 21:32). 'Justice' cannot stand at 3:15 or 6:1, and the classicist concedes some loss of traceability. Changing the English word where Matthew keeps the Greek one would hide the theme from the reader.",
+    "evidence": "Mt 3:15; 5:6; 5:10; 5:20; 6:1; 6:33; 21:32.",
+    "assumption": "7 (keep a recurring key word traceable).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:8",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument at 5:3 p1 applies. Historical-critical and classicist say the size of the promise belongs to τὸν θεὸν ὄψονται and that a solemn adjective raises the register. I do not argue from the size of the promise. The register comes from the macarism form itself, which is the same in all nine lines, so one word must serve throughout.",
+    "evidence": "5:8 μακάριοι οἱ καθαροὶ τῇ καρδίᾳ.",
+    "assumption": "9; 5; 7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:9",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Matthew writes υἱοί while elsewhere using τέκνα (3:9, 7:11, 10:21, 23:37). υἱοὶ θεοῦ links the peacemakers to Jesus as υἱός (3:17; 4:3, 6) and to 5:45 υἱοὶ τοῦ πατρὸς ὑμῶν. 'Sons' keeps that chain visible. A note should say that the referent includes women.",
+    "evidence": "Mt 3:17; 4:3; 4:6; 5:9; 5:45; τέκνα 3:9, 7:11, 10:21, 23:37.",
+    "assumption": "7 (keep υἱός traceable).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:10",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument at 5:6 applies. The same theme word appears three verses apart, and changing it would cut 5:10 off from 5:6, 5:20 and 6:1.",
+    "evidence": "5:6; 5:10; 5:20; 6:1.",
+    "assumption": "7.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:10",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. Jewish-context and classicist say English 'for the sake of' tilts toward purpose. In ordinary English it also gives a cause, as in 'persecuted for the sake of their beliefs', while 'because of' excludes allegiance. Matthew's other uses of ἕνεκεν mark allegiance (10:39, 16:25, 19:29), and 10:18 shows that allegiance survives with a passive of hostile action. That εἰς μαρτύριον adds a purpose there does not empty ἕνεκεν ἐμοῦ of the tie. 'For the sake of' keeps the Greek's range. It also lets 5:10 and 5:11 be rendered in parallel, which both sides want.",
+    "evidence": "Mt 5:10; 5:11; 10:18; 10:39; 16:25; 19:29; Dodson ἕνεκεν 'for the sake of, on account of'.",
+    "assumption": "6 (keep the range English can keep); 9 (parallel wording).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "Historical-critical says that uniformity, my concern, is met equally by 'Fortunate'. I agree, and uniformity was never my reason for 'Blessed'. It only means 5:11 must follow whatever 5:3 has. My reason for 'Blessed' is the scriptural macarism register (5:3 p1). The effect of this line is the change to 'you', and that needs the same word.",
+    "evidence": "5:11 μακάριοί ἐστε after eight μακάριοι οἱ ...",
+    "assumption": "9; 5.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p2",
+    "choice": "c2",
+    "argument": "My argument stands. ἕνεκεν ἐμοῦ takes the place of ἕνεκεν δικαιοσύνης, putting Jesus where righteousness stood, and the reader sees that only if both phrases are rendered the same way. The classicist says 'because of me' also fits 10:39. It does, but it cannot carry 10:18's sense of witness and loyalty under a passive. 'For my sake' includes the cause the persecutors have, and it can also contain jewish-context's reading of a tie to a teacher.",
+    "evidence": "5:10 ἕνεκεν δικαιοσύνης / 5:11 ἕνεκεν ἐμοῦ; 10:18; 10:39; 16:25.",
+    "assumption": "9 (parallel wording); 6.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:11",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "My argument stands. Jewish-context says a bare 'they' invites readers to supply 'the Jews'. The narrative gives no antecedent and names no group, so a reader who supplies one is filling a gap the text leaves open. '[People]' fills that gap too, only in a generic direction, and it does so in brackets. Keeping the unnamed 'they' in both 5:11 and 5:12 (διώξωσιν / ἐδίωξαν) lets the reader hear the same verb used of the same unnamed agents. A note can say that the persecutors are unspecified and that the prophets' persecution is an accusation made from inside Israel's Scriptures.",
+    "evidence": "5:11 ὀνειδίσωσιν ... διώξωσιν ... εἴπωσιν (3pl, no subject); 5:12 οὕτως γὰρ ἐδίωξαν.",
+    "assumption": "6 (do not fill gaps the narrator leaves); 9 (keep the verbal link).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:12",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands, and I concede that 'loud' overstates. χαίρετε καὶ ἀγαλλιᾶσθε is a pair of finite imperatives building to the stronger verb, in the wording of LXX summons to rejoice (Hab 3:18; Ps 31:11). 'Rejoice and exult' keeps two parallel verbs and that heightened register. 'Be overjoyed' breaks the pair.",
+    "evidence": "Mt 5:12; Hab 3:18 LXX; Ps 31:11 LXX; Re 19:7.",
+    "assumption": "9 (form and rhythm of the pair); 5.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:15",
+    "point": "p1",
+    "choice": "c1",
+    "argument": "My argument stands, and all seven agree. 'The grain measure' names the actual household object without a step-4 image swap. A note can give its size.",
+    "evidence": "5:15 ὑπὸ τὸν μόδιον; Dodson μόδιος.",
+    "assumption": "9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:15",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands, and all seven agree. The article on both nouns gives the pair 'the grain measure ... the lampstand'.",
+    "evidence": "5:15 τὸν μόδιον / τὴν λυχνίαν.",
+    "assumption": "9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p1",
+    "choice": "c2",
+    "argument": "My argument stands. Historical-critical and classicist say a cognate does not establish sense. I do not argue from etymology. I argue that the reader should be able to trace a narrative contrast and its fulfilment: 5:16 (people glorify your father) against 6:2 (hypocrites seek to be glorified by people), and the crowds who ἐδόξασαν τὸν θεόν (9:8, 15:31). Both sides agree that 6:2 needs the same verb. 'Glorify' keeps that contrast and the δόξα theme (6:29, 16:27, 25:31), and it leaves 'praise' free for αἰνέω / ἐπαινέω.",
+    "evidence": "Mt 5:16; 6:2; 9:8; 15:31; δόξα 6:29, 16:27, 25:31.",
+    "assumption": "7 (keep the recurring word traceable); 9.",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p2",
+    "choice": "c1",
+    "argument": "My argument stands. Catholic objects that the choice labels prejudge the question. My case does not depend on the label. The ἔργα are seen (ἴδωσιν, ἔμπροσθεν τῶν ἀνθρώπων), 26:10 calls one visible act ἔργον καλόν, and 'deeds' works at 11:2, 11:19 and 23:3. So 'deeds' gives the continuity catholic asks for.",
+    "evidence": "Mt 5:16; 11:2; 11:19; 23:3; 26:10.",
+    "assumption": "7; 3 (later doctrinal senses are reception).",
+    "change_reason": ""
+   },
+   {
+    "ref": "5:16",
+    "point": "p3",
+    "choice": "c2",
+    "argument": "I keep the position I changed to in round 2. The classicist answers that the dead-parent reading cannot arise because of the verb in this clause. But the verb comes after the reader has already met 'your father', and 'in heaven' is just where a dead parent would also be placed. English 'your' hides the plural ὑμῶν, which in Greek fixes one father shared by all the hearers. That ambiguity is created by English and is absent from the Greek. The family chain (4:22, 5:9, 5:45) still holds because the word is still 'father'. The capital must be flagged in a note, as style.md requires.",
+    "evidence": "τὸν πατέρα ὑμῶν (plural) τὸν ἐν τοῖς οὐρανοῖς; 5:45, 5:48, 6:1, 6:9; style.md.",
+    "assumption": "6 (keep the Greek's ambiguities, not ones English creates); 7.",
+    "change_reason": ""
+   }
+  ]
+ }
+}
